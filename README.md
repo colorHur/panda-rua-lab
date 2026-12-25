@@ -1,4 +1,26 @@
-# Panda Lift · 视觉模仿学习与动作扩散
+# Panda 机器人学习 · 从视觉抓取到精密装配
+
+[方孔装配与失败分析](panda-assembly/) · [32 条配对结果](panda-assembly/evidence/paired.json) · [抓取与遮挡实验](#lift) · [推理优化](franka-visual/docs/INFERENCE.md)
+
+## 方孔装配 · 学习对孔、下插与松手
+
+在 MuJoCo 工位中，两台相机观测带标记的方孔件与方柱。策略从 12 条示范学习夹取、搬运、下插、松手和退出。**16 组新组合工况中，扩散策略通过 16 组，动作块 BC 通过 14 组**。含失败的最终水平偏差中位数分别为 0.907 mm 和 1.075 mm。两种模型共用同一工位、感知方法和验收条件，每组各测一次。
+
+<p align="center">
+  <a href="panda-assembly/media/assembly.mp4"><img src="panda-assembly/media/assembly.gif" width="620" alt="同一来料偏移下，左侧示教补偿使工件挂在柱顶，右侧双目扩散策略完成装配"></a>
+</p>
+
+上图为 +8 mm 来料偏移的早期调试案例。左侧为示教路径补偿，右侧为双目扩散策略。动作块 BC 对照来自独立的配对评测。[查看两次失败和验收标准](panda-assembly/) · [播放 MP4](panda-assembly/media/assembly.mp4)
+
+仅用 Python 标准库即可复算装配结果。
+
+```bash
+python3 panda-assembly/report.py
+```
+
+<a id="lift"></a>
+
+## Panda Lift · 视觉模仿学习与动作扩散
 
 在 MuJoCo / robosuite 的 Panda Lift 任务中，对比单步行为克隆（BC）与扩散策略（Diffusion Policy）。两种策略都只使用 **84×84 单目 RGB 和 9 维本体状态**，正常画面下成功率均超过 97%。
 
@@ -58,4 +80,4 @@ python -m lift.results
 
 策略基于 [robomimic](https://github.com/ARISE-Initiative/robomimic) 的 BC 和 [Diffusion Policy](https://github.com/real-stanford/diffusion_policy) 实现。项目保留了[视觉实验冻结源码](franka-visual/frozen/)、[低维对照](franka-sim/)和早期 [二维机械臂实验](PLANAR.md)。
 
-完整环境中，在仓库根目录执行 `PYTHON=franka-visual/.venv/bin/python ./verify.sh`，分别运行视觉、低维与二维测试。
+完整环境中，在仓库根目录执行 `PYTHON=franka-visual/.venv/bin/python ./verify.sh`，分别运行视觉抓取、低维控制、方孔装配与二维测试。

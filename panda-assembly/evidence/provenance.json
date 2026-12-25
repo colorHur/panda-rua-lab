@@ -1,0 +1,52 @@
+{
+  "models": {
+    "bc": {
+      "seconds": 22.69096023200001,
+      "steps": 6000,
+      "checkpoint": "e4968060a8348b5cff8a300348e685cd272bad6ac0c13064a03359a6b6af8228",
+      "reload_exact": true,
+      "parameters": 639160,
+      "seed": 410,
+      "batch": 256,
+      "lr": 0.0006,
+      "aug": 0.012,
+      "ema": 0.995,
+      "sampling": 1,
+      "rows": 2524,
+      "dim": 48,
+      "torch": "2.11.0+cu128",
+      "device": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "evaluation_seconds": 162.597305554,
+      "retrain_sha256": "e4968060a8348b5cff8a300348e685cd272bad6ac0c13064a03359a6b6af8228"
+    },
+    "diffusion": {
+      "seconds": 22.78297601399936,
+      "steps": 6000,
+      "checkpoint": "c80ebe1b03b8ad56b0c40de51329035124d1ddf7bc870663608aab6c2a70ea38",
+      "reload_exact": true,
+      "parameters": 639160,
+      "seed": 410,
+      "batch": 256,
+      "lr": 0.0006,
+      "aug": 0.012,
+      "ema": 0.995,
+      "sampling": 6,
+      "rows": 2524,
+      "dim": 48,
+      "torch": "2.11.0+cu128",
+      "device": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "evaluation_seconds": 160.743746752,
+      "retrain_sha256": "c80ebe1b03b8ad56b0c40de51329035124d1ddf7bc870663608aab6c2a70ea38"
+    }
+  },
+  "teacher_episodes": 12,
+  "teacher_seconds": 120.32206822999979,
+  "square_ph_sha256": "45d8cabb6d57a4c03e839aa5e4b3e58fb60fe8bd20e1951fec563a2abfd14951",
+  "sampling_seed": 1501,
+  "protocol_sha256": "250cf0448032f0ed131480884476eb5c1f8026906e45acac8f0b65aba5503752",
+  "paired_sha256": "03fad56ddd714c94d02e5e0afb914916d48eab3563bfb0ef37f328da53651a8e",
+  "media_sha256": {
+    "assembly.gif": "7a043a1e9402da52155c3077c8f1f048bab08bae08c90f34a40b5ff2670f4b22",
+    "assembly.mp4": "ba49e789f56057ed55bcbf10d9dff7efcafe95f17684aa6ae3cbd2feda03a66f"
+  }
+}
