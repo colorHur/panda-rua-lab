@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="480" viewBox="0 0 1080 480" role="img" aria-label="物理掉件救回数及等待时间"><rect width="1080" height="480" fill="#f8fafc"/>
+<text x="35" y="46" fill="#18334a" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="26" text-anchor="start">推理变慢时，提前请求能省下多少等待？</text>
+<rect x="580" y="30" width="14.00" height="14" rx="3" fill="#506681"/>
+<text x="601" y="43" fill="#18334a" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="15" text-anchor="start">串行等待</text>
+<rect x="710" y="30" width="14.00" height="14" rx="3" fill="#3867cf"/>
+<text x="731" y="43" fill="#18334a" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="15" text-anchor="start">提前请求</text>
+<rect x="830" y="30" width="14.00" height="14" rx="3" fill="#007e70"/>
+<text x="851" y="43" fill="#18334a" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="15" text-anchor="start">提前请求 + 200 ms 回退</text>
+<text x="35" y="90" fill="#18334a" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="15" text-anchor="start">请求时延下限</text>
+<text x="187" y="90" fill="#18334a" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="17" text-anchor="start">成功救回数  /  24 次掉件</text>
+<text x="629" y="90" fill="#18334a" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="17" text-anchor="start">每次掉件的平均等待时间  /  秒</text>
+<text x="35" y="144" fill="#18334a" font-family="Noto Sans CJK SC, sans-serif" font-weight="600" font-size="18" text-anchor="start">自然耗时</text>
+<rect x="187" y="108" width="360.00" height="13" rx="3" fill="#e5ebf1"/>
+<rect x="187" y="108" width="285.00" height="13" rx="3" fill="#506681"/>
+<text x="555" y="120" fill="#506681" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="15" text-anchor="start">19</text>
+<rect x="629" y="108" width="360.00" height="13" rx="3" fill="#e5ebf1"/>
+<rect x="629" y="108" width="105.00" height="13" rx="3" fill="#506681"/>
+<text x="997" y="120" fill="#506681" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="15" text-anchor="start">0.35</text>
+<rect x="187" y="129" width="360.00" height="13" rx="3" fill="#e5ebf1"/>
+<rect x="187" y="129" width="285.00" height="13" rx="3" fill="#3867cf"/>
+<text x="555" y="141" fill="#3867cf" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="15" text-anchor="start">19</text>
+<rect x="629" y="129" width="360.00" height="13" rx="3" fill="#e5ebf1"/>
+<rect x="629" y="129" width="60.00" height="13" rx="3" fill="#3867cf"/>
+<text x="997" y="141" fill="#3867cf" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="15" text-anchor="start">0.20</text>
+<rect x="187" y="150" width="360.00" height="13" rx="3" fill="#e5ebf1"/>
+<rect x="187" y="150" width="285.00" height="13" rx="3" fill="#007e70"/>
+<text x="555" y="162" fill="#007e70" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="15" text-anchor="start">19</text>
+<rect x="629" y="150" width="360.00" height="13" rx="3" fill="#e5ebf1"/>
+<rect x="629" y="150" width="56.25" height="13" rx="3" fill="#007e70"/>
+<text x="997" y="162" fill="#007e70" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="15" text-anchor="start">0.19</text>
+<text x="35" y="223" fill="#18334a" font-family="Noto Sans CJK SC, sans-serif" font-weight="600" font-size="18" text-anchor="start">200 ms</text>
+<rect x="187" y="187" width="360.00" height="13" rx="3" fill="#e5ebf1"/>
+<rect x="187" y="187" width="285.00" height="13" rx="3" fill="#506681"/>
+<text x="555" y="199" fill="#506681" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="15" text-anchor="start">19</text>
+<rect x="629" y="187" width="360.00" height="13" rx="3" fill="#e5ebf1"/>
+<rect x="629" y="187" width="109.37" height="13" rx="3" fill="#506681"/>
+<text x="997" y="199" fill="#506681" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="15" text-anchor="start">0.36</text>
+<rect x="187" y="208" width="360.00" height="13" rx="3" fill="#e5ebf1"/>
+<rect x="187" y="208" width="285.00" height="13" rx="3" fill="#3867cf"/>
+<text x="555" y="220" fill="#3867cf" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="15" text-anchor="start">19</text>
+<rect x="629" y="208" width="360.00" height="13" rx="3" fill="#e5ebf1"/>
+<rect x="629" y="208" width="61.25" height="13" rx="3" fill="#3867cf"/>
+<text x="997" y="220" fill="#3867cf" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="15" text-anchor="start">0.20</text>
+<rect x="187" y="229" width="360.00" height="13" rx="3" fill="#e5ebf1"/>
+<rect x="187" y="229" width="285.00" height="13" rx="3" fill="#007e70"/>
+<text x="555" y="241" fill="#007e70" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="15" text-anchor="start">19</text>
+<rect x="629" y="229" width="360.00" height="13" rx="3" fill="#e5ebf1"/>
+<rect x="629" y="229" width="57.50" height="13" rx="3" fill="#007e70"/>
+<text x="997" y="241" fill="#007e70" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="15" text-anchor="start">0.19</text>
+<text x="35" y="302" fill="#18334a" font-family="Noto Sans CJK SC, sans-serif" font-weight="600" font-size="18" text-anchor="start">600 ms</text>
+<rect x="187" y="266" width="360.00" height="13" rx="3" fill="#e5ebf1"/>
+<rect x="187" y="266" width="150.00" height="13" rx="3" fill="#506681"/>
+<text x="555" y="278" fill="#506681" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="15" text-anchor="start">10</text>
+<rect x="629" y="266" width="360.00" height="13" rx="3" fill="#e5ebf1"/>
+<rect x="629" y="266" width="307.50" height="13" rx="3" fill="#506681"/>
+<text x="997" y="278" fill="#506681" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="15" text-anchor="start">1.03</text>
+<rect x="187" y="287" width="360.00" height="13" rx="3" fill="#e5ebf1"/>
+<rect x="187" y="287" width="285.00" height="13" rx="3" fill="#3867cf"/>
+<text x="555" y="299" fill="#3867cf" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="15" text-anchor="start">19</text>
+<rect x="629" y="287" width="360.00" height="13" rx="3" fill="#e5ebf1"/>
+<rect x="629" y="287" width="172.50" height="13" rx="3" fill="#3867cf"/>
+<text x="997" y="299" fill="#3867cf" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="15" text-anchor="start">0.58</text>
+<rect x="187" y="308" width="360.00" height="13" rx="3" fill="#e5ebf1"/>
+<rect x="187" y="308" width="285.00" height="13" rx="3" fill="#007e70"/>
+<text x="555" y="320" fill="#007e70" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="15" text-anchor="start">19</text>
+<rect x="629" y="308" width="360.00" height="13" rx="3" fill="#e5ebf1"/>
+<rect x="629" y="308" width="57.50" height="13" rx="3" fill="#007e70"/>
+<text x="997" y="320" fill="#007e70" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="15" text-anchor="start">0.19</text>
+<text x="35" y="381" fill="#18334a" font-family="Noto Sans CJK SC, sans-serif" font-weight="600" font-size="18" text-anchor="start">1000 ms</text>
+<rect x="187" y="345" width="360.00" height="13" rx="3" fill="#e5ebf1"/>
+<rect x="187" y="345" width="270.00" height="13" rx="3" fill="#506681"/>
+<text x="555" y="357" fill="#506681" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="15" text-anchor="start">18</text>
+<rect x="629" y="345" width="360.00" height="13" rx="3" fill="#e5ebf1"/>
+<rect x="629" y="345" width="312.50" height="13" rx="3" fill="#506681"/>
+<text x="997" y="357" fill="#506681" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="15" text-anchor="start">1.04</text>
+<rect x="187" y="366" width="360.00" height="13" rx="3" fill="#e5ebf1"/>
+<rect x="187" y="366" width="255.00" height="13" rx="3" fill="#3867cf"/>
+<text x="555" y="378" fill="#3867cf" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="15" text-anchor="start">17</text>
+<rect x="629" y="366" width="360.00" height="13" rx="3" fill="#e5ebf1"/>
+<rect x="629" y="366" width="258.75" height="13" rx="3" fill="#3867cf"/>
+<text x="997" y="378" fill="#3867cf" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="15" text-anchor="start">0.86</text>
+<rect x="187" y="387" width="360.00" height="13" rx="3" fill="#e5ebf1"/>
+<rect x="187" y="387" width="285.00" height="13" rx="3" fill="#007e70"/>
+<text x="555" y="399" fill="#007e70" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="15" text-anchor="start">19</text>
+<rect x="629" y="387" width="360.00" height="13" rx="3" fill="#e5ebf1"/>
+<rect x="629" y="387" width="57.50" height="13" rx="3" fill="#007e70"/>
+<text x="997" y="399" fill="#007e70" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="15" text-anchor="start">0.19</text>
+<text x="35" y="457" fill="#445b70" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="16" text-anchor="start">固定时段二次开爪可能与重抓错开。600 和 1000 ms 下，限时组全部有效决策由本地规则完成。</text>
+</svg>
