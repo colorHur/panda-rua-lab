@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="480" viewBox="0 0 1080 480" role="img" aria-label="按任务截止时间比较 48 次掉件的救回数"><rect width="1080" height="480" fill="#f7f9f8"/>
+<text x="34" y="45" fill="#132e3a" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="28" text-anchor="start">多给两秒，恢复方案的排名会改变</text>
+<text x="35" y="80" fill="#132e3a" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="16" text-anchor="start">累计救回数  /  48 次掉件</text>
+<rect x="679" y="32" width="22" height="6" fill="#ae5326"/>
+<text x="710" y="41" fill="#ae5326" font-family="Noto Sans CJK SC, sans-serif" font-weight="600" font-size="17" text-anchor="start">原路径</text>
+<rect x="812" y="32" width="22" height="6" fill="#00776c"/>
+<text x="843" y="41" fill="#00776c" font-family="Noto Sans CJK SC, sans-serif" font-weight="600" font-size="17" text-anchor="start">限幅侧推与新回撤</text>
+<text x="57" y="376.0" fill="#132e3a" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="15" text-anchor="end">0</text>
+<path d="M76 371.0 L994 371.0" stroke="#d3dfdf"/>
+<text x="57" y="313.6" fill="#132e3a" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="15" text-anchor="end">12</text>
+<path d="M76 308.6 L994 308.6" stroke="#d3dfdf"/>
+<text x="57" y="251.2" fill="#132e3a" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="15" text-anchor="end">24</text>
+<path d="M76 246.2 L994 246.2" stroke="#d3dfdf"/>
+<text x="57" y="188.79999999999998" fill="#132e3a" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="15" text-anchor="end">36</text>
+<path d="M76 183.79999999999998 L994 183.79999999999998" stroke="#d3dfdf"/>
+<text x="57" y="126.39999999999998" fill="#132e3a" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="15" text-anchor="end">48</text>
+<path d="M76 121.39999999999998 L994 121.39999999999998" stroke="#d3dfdf"/>
+<text x="76.0" y="397" fill="#132e3a" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="15" text-anchor="middle">14 s</text>
+<text x="229.0" y="397" fill="#132e3a" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="15" text-anchor="middle">15 s</text>
+<text x="382.0" y="397" fill="#132e3a" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="15" text-anchor="middle">16 s</text>
+<text x="535.0" y="397" fill="#132e3a" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="15" text-anchor="middle">17 s</text>
+<text x="688.0" y="397" fill="#132e3a" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="15" text-anchor="middle">18 s</text>
+<path d="M688.0 100 L688.0 371" stroke="#b8c9c8"/>
+<text x="841.0" y="397" fill="#132e3a" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="15" text-anchor="middle">19 s</text>
+<path d="M841.0 100 L841.0 371" stroke="#b8c9c8"/>
+<text x="994.0" y="397" fill="#132e3a" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="15" text-anchor="middle">20 s</text>
+<path d="M994.0 100 L994.0 371" stroke="#b8c9c8"/>
+<path d="M76 371.0 H198.4 V360.6 H206.05 V319.0 H213.70000000000002 V303.4 H221.35 V287.8 H244.3 V282.6 H825.7 V277.4 H833.35 V261.8 H841.0 V230.6 H848.6500000000001 V225.4 H856.3000000000001 V220.2 H902.2 V204.6 H917.5 V189.0 H932.8000000000001 V183.79999999999998 H940.45 V178.6 H948.1 V173.4 H994" fill="none" stroke="#ae5326" stroke-width="3.5"/>
+<circle cx="688.0" cy="282.6" r="5" fill="#ae5326"/>
+<text x="678.0" y="269.6" fill="#ae5326" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="18" text-anchor="end">17</text>
+<circle cx="841.0" cy="230.6" r="5" fill="#ae5326"/>
+<text x="821.0" y="220.6" fill="#ae5326" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="18" text-anchor="end">27</text>
+<circle cx="994.0" cy="173.4" r="5" fill="#ae5326"/>
+<text x="1006.0" y="163.4" fill="#ae5326" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="18" text-anchor="start">38</text>
+<path d="M76 371.0 H198.4 V360.6 H206.05 V329.4 H213.70000000000002 V313.8 H221.35 V308.6 H818.0500000000001 V287.8 H825.7 V272.2 H833.35 V220.2 H841.0 V157.79999999999998 H848.6500000000001 V131.79999999999998 H856.3000000000001 V126.6 H871.6 V121.39999999999998 H994" fill="none" stroke="#00776c" stroke-width="3.5"/>
+<circle cx="688.0" cy="308.6" r="5" fill="#00776c"/>
+<text x="678.0" y="330.6" fill="#00776c" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="18" text-anchor="end">12</text>
+<circle cx="841.0" cy="157.79999999999998" r="5" fill="#00776c"/>
+<text x="821.0" y="147.79999999999998" fill="#00776c" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="18" text-anchor="end">41</text>
+<circle cx="994.0" cy="121.39999999999998" r="5" fill="#00776c"/>
+<text x="1006.0" y="111.39999999999998" fill="#00776c" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="18" text-anchor="start">48</text>
+<text x="100" y="154" fill="#ae5326" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="20" text-anchor="start">18 秒时，原路径多救回 5 次</text>
+<text x="100" y="189" fill="#00776c" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="20" text-anchor="start">20 秒时，新路径多救回 10 次</text>
+<text x="100" y="222" fill="#4f6774" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="16" text-anchor="start">两组在原 12 秒预算内均未完成恢复。</text>
+<text x="35" y="450" fill="#42596b" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="16" text-anchor="start">从任务开始计时，按存档完成步数截断。若还要求 500 Hz 全程无工装接触，20 秒时两组分别为 37 和 47 次。</text>
+</svg>

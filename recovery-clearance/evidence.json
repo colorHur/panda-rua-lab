@@ -1,0 +1,299 @@
+{
+  "groups": 12,
+  "base_steps": 24308,
+  "normal": 12,
+  "noise": 12,
+  "false_takeovers": 0,
+  "drops": 48,
+  "branches": 240,
+  "post_steps": 49592,
+  "integrated": 16472,
+  "physics_ticks": 557075,
+  "calls": 180,
+  "ms": [
+    161.75,
+    203.62
+  ],
+  "modes": {
+    "legacy": {
+      "by_case": {
+        "early": 12,
+        "nearA": 7,
+        "nearB": 7,
+        "repeat": 12
+      },
+      "budgets": {
+        "240": 0,
+        "360": 17,
+        "380": 27,
+        "400": 38
+      },
+      "completion": {
+        "296": 2,
+        "297": 8,
+        "298": 3,
+        "299": 3,
+        "302": 1,
+        "378": 1,
+        "379": 3,
+        "380": 6,
+        "381": 1,
+        "382": 1,
+        "388": 3,
+        "390": 3,
+        "392": 1,
+        "393": 1,
+        "394": 1
+      },
+      "failures": {
+        "planner stop": 4,
+        "push timeout": 2,
+        "timeout": 3,
+        "contact": 1
+      },
+      "strict": 37,
+      "any_hit": 2,
+      "win": 0,
+      "loss": 0,
+      "group_delta": {
+        "0": 12
+      },
+      "events": {
+        "issue": 113,
+        "screen": 84,
+        "receipt": 84,
+        "stale": 29,
+        "wait": 123,
+        "model": 84,
+        "dispatch": 84,
+        "invalidate": 67
+      }
+    },
+    "stop": {
+      "by_case": {
+        "early": 12,
+        "nearA": 0,
+        "nearB": 0,
+        "repeat": 12
+      },
+      "budgets": {
+        "240": 0,
+        "360": 12,
+        "380": 22,
+        "400": 24
+      },
+      "completion": {
+        "296": 2,
+        "297": 6,
+        "298": 3,
+        "299": 1,
+        "378": 1,
+        "379": 3,
+        "380": 6,
+        "381": 1,
+        "382": 1
+      },
+      "failures": {
+        "planner stop": 24
+      },
+      "strict": 24,
+      "any_hit": 1,
+      "win": 0,
+      "loss": 14,
+      "group_delta": {
+        "0": 3,
+        "-1": 4,
+        "-2": 5
+      },
+      "events": {
+        "issue": 101,
+        "screen": 72,
+        "receipt": 72,
+        "stale": 29,
+        "wait": 123,
+        "model": 72,
+        "dispatch": 72,
+        "invalidate": 36
+      }
+    },
+    "fixed": {
+      "by_case": {
+        "early": 12,
+        "nearA": 11,
+        "nearB": 3,
+        "repeat": 12
+      },
+      "budgets": {
+        "240": 0,
+        "360": 12,
+        "380": 22,
+        "400": 38
+      },
+      "completion": {
+        "296": 2,
+        "297": 6,
+        "298": 3,
+        "299": 1,
+        "378": 1,
+        "379": 3,
+        "380": 6,
+        "381": 1,
+        "382": 1,
+        "388": 7,
+        "390": 3,
+        "391": 1,
+        "392": 1,
+        "393": 1,
+        "394": 1
+      },
+      "failures": {
+        "push timeout": 6,
+        "timeout": 4
+      },
+      "strict": 37,
+      "any_hit": 1,
+      "win": 4,
+      "loss": 4,
+      "group_delta": {
+        "1": 4,
+        "0": 4,
+        "-1": 4
+      },
+      "events": {
+        "issue": 119,
+        "screen": 90,
+        "receipt": 90,
+        "stale": 29,
+        "wait": 123,
+        "model": 90,
+        "dispatch": 90,
+        "invalidate": 78
+      }
+    },
+    "route": {
+      "by_case": {
+        "early": 12,
+        "nearA": 12,
+        "nearB": 12,
+        "repeat": 12
+      },
+      "budgets": {
+        "240": 0,
+        "360": 12,
+        "380": 41,
+        "400": 48
+      },
+      "completion": {
+        "296": 2,
+        "297": 6,
+        "298": 3,
+        "299": 1,
+        "377": 4,
+        "378": 3,
+        "379": 10,
+        "380": 12,
+        "381": 5,
+        "382": 1,
+        "384": 1
+      },
+      "failures": {},
+      "strict": 47,
+      "any_hit": 1,
+      "win": 10,
+      "loss": 0,
+      "group_delta": {
+        "2": 3,
+        "1": 4,
+        "0": 5
+      },
+      "events": {
+        "issue": 125,
+        "screen": 96,
+        "receipt": 96,
+        "stale": 29,
+        "wait": 123,
+        "model": 96,
+        "dispatch": 96,
+        "invalidate": 84
+      }
+    },
+    "matched": {
+      "by_case": {
+        "early": 12,
+        "nearA": 12,
+        "nearB": 12,
+        "repeat": 12
+      },
+      "budgets": {
+        "240": 0,
+        "360": 12,
+        "380": 41,
+        "400": 48
+      },
+      "completion": {
+        "296": 2,
+        "297": 6,
+        "298": 3,
+        "299": 1,
+        "377": 4,
+        "378": 3,
+        "379": 10,
+        "380": 12,
+        "381": 5,
+        "382": 1,
+        "384": 1
+      },
+      "failures": {},
+      "strict": 47,
+      "any_hit": 1,
+      "win": 10,
+      "loss": 0,
+      "group_delta": {
+        "2": 3,
+        "1": 4,
+        "0": 5
+      },
+      "events": {
+        "issue": 125,
+        "screen": 96,
+        "receipt": 96,
+        "stale": 29,
+        "wait": 123,
+        "model": 96,
+        "dispatch": 96,
+        "invalidate": 84
+      }
+    }
+  },
+  "drift": {
+    "raw-8": {
+      "rescued": 10,
+      "planner stop": 1,
+      "contact": 1
+    },
+    "raw8": {
+      "markers lost": 9,
+      "timeout": 2,
+      "contact": 1
+    },
+    "reference-8": {
+      "rescued": 11,
+      "contact": 1
+    },
+    "reference8": {
+      "rescued": 11,
+      "contact": 1
+    },
+    "part_only-8": {
+      "rescued": 10,
+      "planner stop": 1,
+      "contact": 1
+    },
+    "part_only8": {
+      "markers lost": 9,
+      "timeout": 2,
+      "contact": 1
+    }
+  },
+  "identical": 48
+}
