@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1420" height="1050" viewBox="0 0 1420 1050">
+<title>7G 主动故障诊断与信念空间规划</title>
+<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei","PingFang SC",sans-serif}</style>
+<rect x="0" y="0" width="1420" height="1050" rx="0" fill="#eef4f7"/>
+<text x="48" y="61" font-size="39" text-anchor="start" font-weight="700" fill="#112e46">夹爪报警后，花 0.45 秒探测值得吗？</text>
+<text x="50" y="105" font-size="22" text-anchor="start" font-weight="400" fill="#456278">7G    /    Panda · MuJoCo      6 套新料架 × 8 个随机复合故障      同一初态分别运行五种策略</text>
+<rect x="40" y="134" width="1340" height="450" rx="18" fill="#ffffff"/>
+<text x="75" y="185" font-size="25" text-anchor="start" font-weight="700" fill="#112e46">主测试</text>
+<text x="390" y="184" font-size="21" text-anchor="middle" font-weight="400" fill="#456278">按时恢复</text>
+<text x="697" y="184" font-size="21" text-anchor="middle" font-weight="400" fill="#456278">发生空抓</text>
+<text x="950" y="184" font-size="21" text-anchor="middle" font-weight="400" fill="#456278">求助</text>
+<text x="1110" y="184" font-size="21" text-anchor="middle" font-weight="400" fill="#456278">误发</text>
+<text x="1263" y="184" font-size="21" text-anchor="middle" font-weight="400" fill="#456278">平均占用</text>
+<rect x="73" y="205" width="1274" height="1.4" rx="0" fill="#d4e0e7"/>
+<text x="76" y="247" font-size="23" text-anchor="start" font-weight="400" fill="#112e46">强规则</text>
+<rect x="252" y="230" width="175" height="16" rx="3" fill="#d4e0e7"/>
+<rect x="252" y="230" width="54.6875" height="16" rx="3" fill="#007665"/>
+<text x="442" y="247" font-size="21" text-anchor="start" font-weight="700" fill="#007665">15/48</text>
+<rect x="559" y="230" width="175" height="16" rx="3" fill="#d4e0e7"/>
+<rect x="559" y="230" width="18.229166666666668" height="16" rx="3" fill="#b95022"/>
+<text x="749" y="247" font-size="21" text-anchor="start" font-weight="700" fill="#b95022">5/48</text>
+<text x="950" y="247" font-size="22" text-anchor="middle" font-weight="400" fill="#112e46">26/48</text>
+<text x="1110" y="247" font-size="22" text-anchor="middle" font-weight="400" fill="#112e46">0/48</text>
+<text x="1263" y="247" font-size="22" text-anchor="middle" font-weight="400" fill="#112e46">7.74 s</text>
+<text x="76" y="309" font-size="23" text-anchor="start" font-weight="700" fill="#112e46">7F 多步</text>
+<rect x="252" y="292" width="175" height="16" rx="3" fill="#d4e0e7"/>
+<rect x="252" y="292" width="83.85416666666667" height="16" rx="3" fill="#007665"/>
+<text x="442" y="309" font-size="21" text-anchor="start" font-weight="700" fill="#007665">23/48</text>
+<rect x="559" y="292" width="175" height="16" rx="3" fill="#d4e0e7"/>
+<rect x="559" y="292" width="54.6875" height="16" rx="3" fill="#b95022"/>
+<text x="749" y="309" font-size="21" text-anchor="start" font-weight="700" fill="#b95022">15/48</text>
+<text x="950" y="309" font-size="22" text-anchor="middle" font-weight="400" fill="#112e46">23/48</text>
+<text x="1110" y="309" font-size="22" text-anchor="middle" font-weight="400" fill="#112e46">0/48</text>
+<text x="1263" y="309" font-size="22" text-anchor="middle" font-weight="400" fill="#112e46">8.15 s</text>
+<text x="76" y="371" font-size="23" text-anchor="start" font-weight="400" fill="#112e46">固定探测</text>
+<rect x="252" y="354" width="175" height="16" rx="3" fill="#d4e0e7"/>
+<rect x="252" y="354" width="72.91666666666667" height="16" rx="3" fill="#007665"/>
+<text x="442" y="371" font-size="21" text-anchor="start" font-weight="700" fill="#007665">20/48</text>
+<rect x="559" y="354" width="175" height="16" rx="3" fill="#d4e0e7"/>
+<rect x="559" y="354" width="43.75" height="16" rx="3" fill="#b95022"/>
+<text x="749" y="371" font-size="21" text-anchor="start" font-weight="700" fill="#b95022">12/48</text>
+<text x="950" y="371" font-size="22" text-anchor="middle" font-weight="400" fill="#112e46">25/48</text>
+<text x="1110" y="371" font-size="22" text-anchor="middle" font-weight="400" fill="#112e46">0/48</text>
+<text x="1263" y="371" font-size="22" text-anchor="middle" font-weight="400" fill="#112e46">8.33 s</text>
+<text x="76" y="433" font-size="23" text-anchor="start" font-weight="400" fill="#112e46">7G 禁用探测</text>
+<rect x="252" y="416" width="175" height="16" rx="3" fill="#d4e0e7"/>
+<rect x="252" y="416" width="83.85416666666667" height="16" rx="3" fill="#007665"/>
+<text x="442" y="433" font-size="21" text-anchor="start" font-weight="700" fill="#007665">23/48</text>
+<rect x="559" y="416" width="175" height="16" rx="3" fill="#d4e0e7"/>
+<rect x="559" y="416" width="54.6875" height="16" rx="3" fill="#b95022"/>
+<text x="749" y="433" font-size="21" text-anchor="start" font-weight="700" fill="#b95022">15/48</text>
+<text x="950" y="433" font-size="22" text-anchor="middle" font-weight="400" fill="#112e46">23/48</text>
+<text x="1110" y="433" font-size="22" text-anchor="middle" font-weight="400" fill="#112e46">0/48</text>
+<text x="1263" y="433" font-size="22" text-anchor="middle" font-weight="400" fill="#112e46">8.15 s</text>
+<rect x="57" y="457" width="1306" height="57" rx="8" fill="#e7f6f2"/>
+<text x="76" y="495" font-size="23" text-anchor="start" font-weight="700" fill="#112e46">7G 主动诊断</text>
+<rect x="252" y="478" width="175" height="16" rx="3" fill="#d4e0e7"/>
+<rect x="252" y="478" width="83.85416666666667" height="16" rx="3" fill="#007665"/>
+<text x="442" y="495" font-size="21" text-anchor="start" font-weight="700" fill="#007665">23/48</text>
+<rect x="559" y="478" width="175" height="16" rx="3" fill="#d4e0e7"/>
+<rect x="559" y="478" width="21.875" height="16" rx="3" fill="#b95022"/>
+<text x="749" y="495" font-size="21" text-anchor="start" font-weight="700" fill="#b95022">6/48</text>
+<text x="950" y="495" font-size="22" text-anchor="middle" font-weight="400" fill="#112e46">23/48</text>
+<text x="1110" y="495" font-size="22" text-anchor="middle" font-weight="400" fill="#112e46">0/48</text>
+<text x="1263" y="495" font-size="22" text-anchor="middle" font-weight="700" fill="#112e46">7.39 s</text>
+<text x="76" y="552" font-size="19" text-anchor="start" font-weight="400" fill="#456278">按任务计数。空抓与求助可发生在同一单。占用从初始自检结束算起，包含求助退出，不含人工处理。</text>
+<rect x="40" y="606" width="662" height="355" rx="18" fill="#ffffff"/>
+<rect x="722" y="606" width="658" height="355" rx="18" fill="#ffffff"/>
+<text x="74" y="658" font-size="25" text-anchor="start" font-weight="700" fill="#112e46">短探测提供了多少信息？</text>
+<text x="74" y="700" font-size="19" text-anchor="start" font-weight="400" fill="#456278">首次主动探测前后，同一组 17 单的三类 Brier 误差</text>
+<text x="75" y="766" font-size="22" text-anchor="start" font-weight="700" fill="#112e46">探测前</text>
+<rect x="179" y="744" width="352" height="24" rx="3" fill="#d4e0e7"/>
+<rect x="179" y="744" width="240.05882352941177" height="24" rx="3" fill="#2a5b96"/>
+<text x="552" y="766" font-size="23" text-anchor="start" font-weight="700" fill="#2a5b96">0.682</text>
+<text x="75" y="831" font-size="22" text-anchor="start" font-weight="700" fill="#112e46">探测后</text>
+<rect x="179" y="809" width="352" height="24" rx="3" fill="#d4e0e7"/>
+<rect x="179" y="809" width="120.6059217775401" height="24" rx="3" fill="#007665"/>
+<text x="552" y="831" font-size="23" text-anchor="start" font-weight="700" fill="#007665">0.343</text>
+<text x="75" y="895" font-size="19" text-anchor="start" font-weight="400" fill="#456278">越低越好。读数只区分能否闭爪。</text>
+<text x="75" y="929" font-size="19" text-anchor="start" font-weight="400" fill="#456278">持续锁死和需要复位仍须靠复位回执区分。</text>
+<text x="756" y="658" font-size="25" text-anchor="start" font-weight="700" fill="#112e46">开度变化读数偏了，会发生什么？</text>
+<text x="756" y="700" font-size="19" text-anchor="start" font-weight="400" fill="#456278">只复测主动探测的 17 单，偏差叠加在分箱之前</text>
+<text x="825" y="746" font-size="19" text-anchor="middle" font-weight="400" fill="#456278">差分偏差</text>
+<text x="995" y="746" font-size="19" text-anchor="middle" font-weight="400" fill="#456278">按时恢复</text>
+<text x="1142" y="746" font-size="19" text-anchor="middle" font-weight="400" fill="#456278">空抓</text>
+<text x="1284" y="746" font-size="19" text-anchor="middle" font-weight="400" fill="#456278">求助</text>
+<text x="825" y="784" font-size="20" text-anchor="middle" font-weight="400" fill="#112e46">−8 mm</text>
+<text x="995" y="784" font-size="22" text-anchor="middle" font-weight="700" fill="#007665">4</text>
+<text x="1142" y="784" font-size="22" text-anchor="middle" font-weight="700" fill="#b95022">0</text>
+<text x="1284" y="784" font-size="22" text-anchor="middle" font-weight="700" fill="#112e46">13</text>
+<text x="825" y="824" font-size="20" text-anchor="middle" font-weight="700" fill="#112e46">原读数</text>
+<text x="995" y="824" font-size="22" text-anchor="middle" font-weight="700" fill="#007665">7</text>
+<text x="1142" y="824" font-size="22" text-anchor="middle" font-weight="700" fill="#b95022">1</text>
+<text x="1284" y="824" font-size="22" text-anchor="middle" font-weight="700" fill="#112e46">10</text>
+<text x="825" y="864" font-size="20" text-anchor="middle" font-weight="400" fill="#112e46">+8 mm</text>
+<text x="995" y="864" font-size="22" text-anchor="middle" font-weight="700" fill="#007665">7</text>
+<text x="1142" y="864" font-size="22" text-anchor="middle" font-weight="700" fill="#b95022">8</text>
+<text x="1284" y="864" font-size="22" text-anchor="middle" font-weight="700" fill="#112e46">10</text>
+<text x="756" y="908" font-size="18" text-anchor="start" font-weight="400" fill="#456278">读数偏低后新增的 3 次求助，从求助点继续均按时完成。</text>
+<text x="756" y="937" font-size="18" text-anchor="start" font-weight="400" fill="#456278">这是额外压力测试，不能据此推算现场故障率。</text>
+<text x="49" y="1014" font-size="19" text-anchor="start" font-weight="400" fill="#456278">单次探测为 3 拍短闭爪、5 拍松开及 1 拍正常调度。延迟压力测试、正常订单、缺货对照均另计。</text>
+</svg>
