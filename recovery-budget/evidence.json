@@ -1,0 +1,613 @@
+{
+  "control_hz": 20,
+  "physics_hz": 500,
+  "splits": {
+    "train": {
+      "cases": 75,
+      "drops": 75,
+      "steps": 20916,
+      "branches": 96,
+      "pairs": 21,
+      "before": 4
+    },
+    "val": {
+      "cases": 16,
+      "drops": 16,
+      "steps": 3960,
+      "branches": 20,
+      "before": 3,
+      "pairs": 4
+    },
+    "test": {
+      "cases": 48,
+      "drops": 48,
+      "steps": 11596,
+      "branches": 59,
+      "before": 8,
+      "pairs": 11
+    }
+  },
+  "groups": {
+    "train": 39,
+    "val": 4,
+    "test": 12
+  },
+  "fit_groups": 38,
+  "training_records": 92,
+  "val_records": 17,
+  "val_brier": 0.0066,
+  "checkpoint": 500,
+  "normal": {
+    "n": 12,
+    "passed": 12,
+    "takeovers": 0,
+    "steps": 2550
+  },
+  "passive_steps": 10924,
+  "prefix_substeps": 71725,
+  "prefix_contacts": 0,
+  "predecision_contacts": 8,
+  "first_tick_contacts": 5,
+  "pair_profiles": {
+    "grab_contact_shift_success": 1,
+    "both_success": 10
+  },
+  "calls": {
+    "raw": {
+      "n": 55,
+      "p50_ms": 190.711,
+      "p95_ms": 452.2872
+    },
+    "rua": {
+      "n": 55,
+      "p50_ms": 175.1114,
+      "p95_ms": 395.0893
+    }
+  },
+  "rua_vs_raw_tool_changes": {
+    "240": 0,
+    "300": 0,
+    "360": 0,
+    "380": 10,
+    "400": 10
+  },
+  "rescue_ceiling": {
+    "240": 0,
+    "300": 11,
+    "360": 16,
+    "380": 16,
+    "400": 40
+  },
+  "results": {
+    "240": {
+      "passive": {
+        "rescued": 0,
+        "contacts": 8,
+        "control_steps": 4524,
+        "success_steps": 0,
+        "pair_pass": 0,
+        "pair_contact": 0,
+        "tools": {
+          "continue": 11
+        }
+      },
+      "fixed": {
+        "rescued": 0,
+        "contacts": 8,
+        "control_steps": 4524,
+        "success_steps": 0,
+        "pair_pass": 0,
+        "pair_contact": 0,
+        "tools": {
+          "SHIFT": 10,
+          "GRAB": 1
+        }
+      },
+      "timed": {
+        "rescued": 0,
+        "contacts": 9,
+        "control_steps": 4480,
+        "success_steps": 0,
+        "pair_pass": 0,
+        "pair_contact": 1,
+        "tools": {
+          "GRAB": 11
+        }
+      },
+      "value": {
+        "rescued": 0,
+        "contacts": 8,
+        "control_steps": 4524,
+        "success_steps": 0,
+        "pair_pass": 0,
+        "pair_contact": 0,
+        "tools": {
+          "SHIFT": 11
+        }
+      },
+      "raw": {
+        "rescued": 0,
+        "contacts": 9,
+        "control_steps": 4480,
+        "success_steps": 0,
+        "pair_pass": 0,
+        "pair_contact": 1,
+        "tools": {
+          "GRAB": 11
+        }
+      },
+      "rua": {
+        "rescued": 0,
+        "contacts": 9,
+        "control_steps": 4480,
+        "success_steps": 0,
+        "pair_pass": 0,
+        "pair_contact": 1,
+        "tools": {
+          "GRAB": 11
+        }
+      }
+    },
+    "300": {
+      "passive": {
+        "rescued": 0,
+        "contacts": 8,
+        "control_steps": 6924,
+        "success_steps": 0,
+        "pair_pass": 0,
+        "pair_contact": 0,
+        "tools": {
+          "continue": 11
+        }
+      },
+      "fixed": {
+        "rescued": 4,
+        "contacts": 8,
+        "control_steps": 6923,
+        "success_steps": 685,
+        "pair_pass": 0,
+        "pair_contact": 0,
+        "tools": {
+          "SHIFT": 10,
+          "GRAB": 1
+        }
+      },
+      "timed": {
+        "rescued": 11,
+        "contacts": 9,
+        "control_steps": 6815,
+        "success_steps": 1887,
+        "pair_pass": 7,
+        "pair_contact": 1,
+        "tools": {
+          "GRAB": 11
+        }
+      },
+      "value": {
+        "rescued": 11,
+        "contacts": 8,
+        "control_steps": 6919,
+        "success_steps": 1887,
+        "pair_pass": 7,
+        "pair_contact": 0,
+        "tools": {
+          "SHIFT": 1,
+          "GRAB": 10
+        }
+      },
+      "raw": {
+        "rescued": 11,
+        "contacts": 9,
+        "control_steps": 6815,
+        "success_steps": 1887,
+        "pair_pass": 7,
+        "pair_contact": 1,
+        "tools": {
+          "GRAB": 11
+        }
+      },
+      "rua": {
+        "rescued": 11,
+        "contacts": 9,
+        "control_steps": 6815,
+        "success_steps": 1887,
+        "pair_pass": 7,
+        "pair_contact": 1,
+        "tools": {
+          "GRAB": 11
+        }
+      }
+    },
+    "360": {
+      "passive": {
+        "rescued": 0,
+        "contacts": 8,
+        "control_steps": 9324,
+        "success_steps": 0,
+        "pair_pass": 0,
+        "pair_contact": 0,
+        "tools": {
+          "continue": 11
+        }
+      },
+      "fixed": {
+        "rescued": 7,
+        "contacts": 8,
+        "control_steps": 8907,
+        "success_steps": 1199,
+        "pair_pass": 1,
+        "pair_contact": 0,
+        "tools": {
+          "SHIFT": 10,
+          "GRAB": 1
+        }
+      },
+      "timed": {
+        "rescued": 16,
+        "contacts": 9,
+        "control_steps": 8202,
+        "success_steps": 2744,
+        "pair_pass": 10,
+        "pair_contact": 1,
+        "tools": {
+          "GRAB": 11
+        }
+      },
+      "value": {
+        "rescued": 16,
+        "contacts": 8,
+        "control_steps": 8366,
+        "success_steps": 2744,
+        "pair_pass": 10,
+        "pair_contact": 0,
+        "tools": {
+          "SHIFT": 1,
+          "GRAB": 10
+        }
+      },
+      "raw": {
+        "rescued": 16,
+        "contacts": 9,
+        "control_steps": 8202,
+        "success_steps": 2744,
+        "pair_pass": 10,
+        "pair_contact": 1,
+        "tools": {
+          "GRAB": 11
+        }
+      },
+      "rua": {
+        "rescued": 16,
+        "contacts": 9,
+        "control_steps": 8202,
+        "success_steps": 2744,
+        "pair_pass": 10,
+        "pair_contact": 1,
+        "tools": {
+          "GRAB": 11
+        }
+      }
+    },
+    "380": {
+      "passive": {
+        "rescued": 0,
+        "contacts": 8,
+        "control_steps": 10124,
+        "success_steps": 0,
+        "pair_pass": 0,
+        "pair_contact": 0,
+        "tools": {
+          "continue": 11
+        }
+      },
+      "fixed": {
+        "rescued": 7,
+        "contacts": 8,
+        "control_steps": 9567,
+        "success_steps": 1199,
+        "pair_pass": 1,
+        "pair_contact": 0,
+        "tools": {
+          "SHIFT": 10,
+          "GRAB": 1
+        }
+      },
+      "timed": {
+        "rescued": 16,
+        "contacts": 9,
+        "control_steps": 8662,
+        "success_steps": 2744,
+        "pair_pass": 10,
+        "pair_contact": 1,
+        "tools": {
+          "GRAB": 11
+        }
+      },
+      "value": {
+        "rescued": 16,
+        "contacts": 8,
+        "control_steps": 8846,
+        "success_steps": 2744,
+        "pair_pass": 10,
+        "pair_contact": 0,
+        "tools": {
+          "SHIFT": 1,
+          "GRAB": 10
+        }
+      },
+      "raw": {
+        "rescued": 16,
+        "contacts": 9,
+        "control_steps": 8662,
+        "success_steps": 2744,
+        "pair_pass": 10,
+        "pair_contact": 1,
+        "tools": {
+          "GRAB": 11
+        }
+      },
+      "rua": {
+        "rescued": 6,
+        "contacts": 9,
+        "control_steps": 9461,
+        "success_steps": 1027,
+        "pair_pass": 0,
+        "pair_contact": 1,
+        "tools": {
+          "GRAB": 1,
+          "SHIFT": 10
+        }
+      }
+    },
+    "400": {
+      "passive": {
+        "rescued": 0,
+        "contacts": 8,
+        "control_steps": 10924,
+        "success_steps": 0,
+        "pair_pass": 0,
+        "pair_contact": 0,
+        "tools": {
+          "continue": 11
+        }
+      },
+      "fixed": {
+        "rescued": 40,
+        "contacts": 8,
+        "control_steps": 9724,
+        "success_steps": 9713,
+        "pair_pass": 11,
+        "pair_contact": 0,
+        "tools": {
+          "SHIFT": 10,
+          "GRAB": 1
+        }
+      },
+      "timed": {
+        "rescued": 40,
+        "contacts": 8,
+        "control_steps": 9724,
+        "success_steps": 9713,
+        "pair_pass": 11,
+        "pair_contact": 0,
+        "tools": {
+          "SHIFT": 10,
+          "GRAB": 1
+        }
+      },
+      "value": {
+        "rescued": 40,
+        "contacts": 8,
+        "control_steps": 8959,
+        "success_steps": 8948,
+        "pair_pass": 11,
+        "pair_contact": 0,
+        "tools": {
+          "SHIFT": 1,
+          "GRAB": 10
+        }
+      },
+      "raw": {
+        "rescued": 39,
+        "contacts": 9,
+        "control_steps": 8766,
+        "success_steps": 8684,
+        "pair_pass": 10,
+        "pair_contact": 1,
+        "tools": {
+          "GRAB": 11
+        }
+      },
+      "rua": {
+        "rescued": 39,
+        "contacts": 9,
+        "control_steps": 9615,
+        "success_steps": 9533,
+        "pair_pass": 10,
+        "pair_contact": 1,
+        "tools": {
+          "GRAB": 1,
+          "SHIFT": 10
+        }
+      }
+    }
+  },
+  "value_vs": {
+    "240": {
+      "fixed": {
+        "value_wins": 0,
+        "value_losses": 0,
+        "source_deltas": {
+          "0": 12
+        },
+        "tool_diff": 1
+      },
+      "timed": {
+        "value_wins": 0,
+        "value_losses": 0,
+        "source_deltas": {
+          "0": 12
+        },
+        "tool_diff": 11
+      },
+      "raw": {
+        "value_wins": 0,
+        "value_losses": 0,
+        "source_deltas": {
+          "0": 12
+        },
+        "tool_diff": 11
+      },
+      "rua": {
+        "value_wins": 0,
+        "value_losses": 0,
+        "source_deltas": {
+          "0": 12
+        },
+        "tool_diff": 11
+      }
+    },
+    "300": {
+      "fixed": {
+        "value_wins": 7,
+        "value_losses": 0,
+        "source_deltas": {
+          "0": 5,
+          "1": 7
+        },
+        "tool_diff": 9
+      },
+      "timed": {
+        "value_wins": 0,
+        "value_losses": 0,
+        "source_deltas": {
+          "0": 12
+        },
+        "tool_diff": 1
+      },
+      "raw": {
+        "value_wins": 0,
+        "value_losses": 0,
+        "source_deltas": {
+          "0": 12
+        },
+        "tool_diff": 1
+      },
+      "rua": {
+        "value_wins": 0,
+        "value_losses": 0,
+        "source_deltas": {
+          "0": 12
+        },
+        "tool_diff": 1
+      }
+    },
+    "360": {
+      "fixed": {
+        "value_wins": 9,
+        "value_losses": 0,
+        "source_deltas": {
+          "0": 3,
+          "1": 9
+        },
+        "tool_diff": 9
+      },
+      "timed": {
+        "value_wins": 0,
+        "value_losses": 0,
+        "source_deltas": {
+          "0": 12
+        },
+        "tool_diff": 1
+      },
+      "raw": {
+        "value_wins": 0,
+        "value_losses": 0,
+        "source_deltas": {
+          "0": 12
+        },
+        "tool_diff": 1
+      },
+      "rua": {
+        "value_wins": 0,
+        "value_losses": 0,
+        "source_deltas": {
+          "0": 12
+        },
+        "tool_diff": 1
+      }
+    },
+    "380": {
+      "fixed": {
+        "value_wins": 9,
+        "value_losses": 0,
+        "source_deltas": {
+          "0": 3,
+          "1": 9
+        },
+        "tool_diff": 9
+      },
+      "timed": {
+        "value_wins": 0,
+        "value_losses": 0,
+        "source_deltas": {
+          "0": 12
+        },
+        "tool_diff": 1
+      },
+      "raw": {
+        "value_wins": 0,
+        "value_losses": 0,
+        "source_deltas": {
+          "0": 12
+        },
+        "tool_diff": 1
+      },
+      "rua": {
+        "value_wins": 10,
+        "value_losses": 0,
+        "source_deltas": {
+          "0": 2,
+          "1": 10
+        },
+        "tool_diff": 11
+      }
+    },
+    "400": {
+      "fixed": {
+        "value_wins": 0,
+        "value_losses": 0,
+        "source_deltas": {
+          "0": 12
+        },
+        "tool_diff": 9
+      },
+      "timed": {
+        "value_wins": 0,
+        "value_losses": 0,
+        "source_deltas": {
+          "0": 12
+        },
+        "tool_diff": 9
+      },
+      "raw": {
+        "value_wins": 1,
+        "value_losses": 0,
+        "source_deltas": {
+          "0": 11,
+          "1": 1
+        },
+        "tool_diff": 1
+      },
+      "rua": {
+        "value_wins": 1,
+        "value_losses": 0,
+        "source_deltas": {
+          "0": 11,
+          "1": 1
+        },
+        "tool_diff": 11
+      }
+    }
+  }
+}

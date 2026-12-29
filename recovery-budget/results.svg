@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="510" viewBox="0 0 1080 510" role="img" aria-label="48 次掉件中各方案的救回和工装接触次数，按任务总时限比较"><rect width="1080" height="510" fill="#f6f8f9"/>
+<text x="34" y="47" fill="#173340" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="27" text-anchor="start">19 秒时，给 Qwen 读入工具估值后少救回 10 次</text>
+<text x="35" y="82" fill="#50677a" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="16" text-anchor="start">同一批 48 次掉件，12 个独立来源。时限从任务开始计算。</text>
+<text x="762" y="82" fill="#006457" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="17" text-anchor="start">救回次数</text>
+<text x="860" y="82" fill="#677782" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="start">/</text>
+<text x="885" y="82" fill="#a83f1e" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="17" text-anchor="start">工装接触次数</text>
+<text x="36" y="129" fill="#173340" font-family="Noto Sans CJK SC, sans-serif" font-weight="600" font-size="17" text-anchor="start">决策策略</text>
+<text x="310" y="129" fill="#173340" font-family="Noto Sans CJK SC, sans-serif" font-weight="600" font-size="18" text-anchor="middle">12 秒</text>
+<text x="471" y="129" fill="#173340" font-family="Noto Sans CJK SC, sans-serif" font-weight="600" font-size="18" text-anchor="middle">15 秒</text>
+<text x="632" y="129" fill="#173340" font-family="Noto Sans CJK SC, sans-serif" font-weight="600" font-size="18" text-anchor="middle">18 秒</text>
+<text x="793" y="129" fill="#173340" font-family="Noto Sans CJK SC, sans-serif" font-weight="600" font-size="18" text-anchor="middle">19 秒</text>
+<text x="954" y="129" fill="#173340" font-family="Noto Sans CJK SC, sans-serif" font-weight="600" font-size="18" text-anchor="middle">20 秒</text>
+<text x="36" y="171" fill="#173340" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="18" text-anchor="start">不介入</text>
+<rect x="233" y="143" width="154" height="41" rx="5" fill="#e9edf1"/>
+<text x="297" y="171" fill="#006457" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="21" text-anchor="end">0</text>
+<text x="310" y="170" fill="#65777a" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="middle">/</text>
+<text x="324" y="170" fill="#a83f1e" font-family="Noto Sans CJK SC, sans-serif" font-weight="600" font-size="18" text-anchor="start">8</text>
+<rect x="394" y="143" width="154" height="41" rx="5" fill="#e9edf1"/>
+<text x="458" y="171" fill="#006457" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="21" text-anchor="end">0</text>
+<text x="471" y="170" fill="#65777a" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="middle">/</text>
+<text x="485" y="170" fill="#a83f1e" font-family="Noto Sans CJK SC, sans-serif" font-weight="600" font-size="18" text-anchor="start">8</text>
+<rect x="555" y="143" width="154" height="41" rx="5" fill="#e9edf1"/>
+<text x="619" y="171" fill="#006457" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="21" text-anchor="end">0</text>
+<text x="632" y="170" fill="#65777a" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="middle">/</text>
+<text x="646" y="170" fill="#a83f1e" font-family="Noto Sans CJK SC, sans-serif" font-weight="600" font-size="18" text-anchor="start">8</text>
+<rect x="716" y="143" width="154" height="41" rx="5" fill="#e9edf1"/>
+<text x="780" y="171" fill="#006457" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="21" text-anchor="end">0</text>
+<text x="793" y="170" fill="#65777a" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="middle">/</text>
+<text x="807" y="170" fill="#a83f1e" font-family="Noto Sans CJK SC, sans-serif" font-weight="600" font-size="18" text-anchor="start">8</text>
+<rect x="877" y="143" width="154" height="41" rx="5" fill="#e9edf1"/>
+<text x="941" y="171" fill="#006457" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="21" text-anchor="end">0</text>
+<text x="954" y="170" fill="#65777a" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="middle">/</text>
+<text x="968" y="170" fill="#a83f1e" font-family="Noto Sans CJK SC, sans-serif" font-weight="600" font-size="18" text-anchor="start">8</text>
+<text x="36" y="218" fill="#173340" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="18" text-anchor="start">保守规则</text>
+<rect x="233" y="190" width="154" height="41" rx="5" fill="#e9edf1"/>
+<text x="297" y="218" fill="#006457" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="21" text-anchor="end">0</text>
+<text x="310" y="217" fill="#65777a" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="middle">/</text>
+<text x="324" y="217" fill="#a83f1e" font-family="Noto Sans CJK SC, sans-serif" font-weight="600" font-size="18" text-anchor="start">8</text>
+<rect x="394" y="190" width="154" height="41" rx="5" fill="#e8f2ef"/>
+<text x="458" y="218" fill="#006457" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="21" text-anchor="end">4</text>
+<text x="471" y="217" fill="#65777a" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="middle">/</text>
+<text x="485" y="217" fill="#a83f1e" font-family="Noto Sans CJK SC, sans-serif" font-weight="600" font-size="18" text-anchor="start">8</text>
+<rect x="555" y="190" width="154" height="41" rx="5" fill="#e8f2ef"/>
+<text x="619" y="218" fill="#006457" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="21" text-anchor="end">7</text>
+<text x="632" y="217" fill="#65777a" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="middle">/</text>
+<text x="646" y="217" fill="#a83f1e" font-family="Noto Sans CJK SC, sans-serif" font-weight="600" font-size="18" text-anchor="start">8</text>
+<rect x="716" y="190" width="154" height="41" rx="5" fill="#e8f2ef"/>
+<text x="780" y="218" fill="#006457" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="21" text-anchor="end">7</text>
+<text x="793" y="217" fill="#65777a" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="middle">/</text>
+<text x="807" y="217" fill="#a83f1e" font-family="Noto Sans CJK SC, sans-serif" font-weight="600" font-size="18" text-anchor="start">8</text>
+<rect x="877" y="190" width="154" height="41" rx="5" fill="#b9e1d3"/>
+<text x="941" y="218" fill="#006457" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="21" text-anchor="end">40</text>
+<text x="954" y="217" fill="#65777a" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="middle">/</text>
+<text x="968" y="217" fill="#a83f1e" font-family="Noto Sans CJK SC, sans-serif" font-weight="600" font-size="18" text-anchor="start">8</text>
+<text x="36" y="265" fill="#173340" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="18" text-anchor="start">时间规则</text>
+<rect x="233" y="237" width="154" height="41" rx="5" fill="#e9edf1"/>
+<text x="297" y="265" fill="#006457" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="21" text-anchor="end">0</text>
+<text x="310" y="264" fill="#65777a" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="middle">/</text>
+<text x="324" y="264" fill="#a83f1e" font-family="Noto Sans CJK SC, sans-serif" font-weight="600" font-size="18" text-anchor="start">9</text>
+<rect x="394" y="237" width="154" height="41" rx="5" fill="#d5ece4"/>
+<text x="458" y="265" fill="#006457" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="21" text-anchor="end">11</text>
+<text x="471" y="264" fill="#65777a" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="middle">/</text>
+<text x="485" y="264" fill="#a83f1e" font-family="Noto Sans CJK SC, sans-serif" font-weight="600" font-size="18" text-anchor="start">9</text>
+<rect x="555" y="237" width="154" height="41" rx="5" fill="#d5ece4"/>
+<text x="619" y="265" fill="#006457" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="21" text-anchor="end">16</text>
+<text x="632" y="264" fill="#65777a" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="middle">/</text>
+<text x="646" y="264" fill="#a83f1e" font-family="Noto Sans CJK SC, sans-serif" font-weight="600" font-size="18" text-anchor="start">9</text>
+<rect x="716" y="237" width="154" height="41" rx="5" fill="#d5ece4"/>
+<text x="780" y="265" fill="#006457" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="21" text-anchor="end">16</text>
+<text x="793" y="264" fill="#65777a" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="middle">/</text>
+<text x="807" y="264" fill="#a83f1e" font-family="Noto Sans CJK SC, sans-serif" font-weight="600" font-size="18" text-anchor="start">9</text>
+<rect x="877" y="237" width="154" height="41" rx="5" fill="#b9e1d3"/>
+<text x="941" y="265" fill="#006457" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="21" text-anchor="end">40</text>
+<text x="954" y="264" fill="#65777a" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="middle">/</text>
+<text x="968" y="264" fill="#a83f1e" font-family="Noto Sans CJK SC, sans-serif" font-weight="600" font-size="18" text-anchor="start">8</text>
+<text x="36" y="312" fill="#173340" font-family="Noto Sans CJK SC, sans-serif" font-weight="600" font-size="18" text-anchor="start">价值网络</text>
+<rect x="233" y="284" width="154" height="41" rx="5" fill="#e9edf1"/>
+<text x="297" y="312" fill="#006457" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="21" text-anchor="end">0</text>
+<text x="310" y="311" fill="#65777a" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="middle">/</text>
+<text x="324" y="311" fill="#a83f1e" font-family="Noto Sans CJK SC, sans-serif" font-weight="600" font-size="18" text-anchor="start">8</text>
+<rect x="394" y="284" width="154" height="41" rx="5" fill="#d5ece4"/>
+<text x="458" y="312" fill="#006457" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="21" text-anchor="end">11</text>
+<text x="471" y="311" fill="#65777a" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="middle">/</text>
+<text x="485" y="311" fill="#a83f1e" font-family="Noto Sans CJK SC, sans-serif" font-weight="600" font-size="18" text-anchor="start">8</text>
+<rect x="555" y="284" width="154" height="41" rx="5" fill="#d5ece4"/>
+<text x="619" y="312" fill="#006457" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="21" text-anchor="end">16</text>
+<text x="632" y="311" fill="#65777a" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="middle">/</text>
+<text x="646" y="311" fill="#a83f1e" font-family="Noto Sans CJK SC, sans-serif" font-weight="600" font-size="18" text-anchor="start">8</text>
+<rect x="716" y="284" width="154" height="41" rx="5" fill="#d5ece4"/>
+<text x="780" y="312" fill="#006457" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="21" text-anchor="end">16</text>
+<text x="793" y="311" fill="#65777a" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="middle">/</text>
+<text x="807" y="311" fill="#a83f1e" font-family="Noto Sans CJK SC, sans-serif" font-weight="600" font-size="18" text-anchor="start">8</text>
+<rect x="877" y="284" width="154" height="41" rx="5" fill="#b9e1d3"/>
+<text x="941" y="312" fill="#006457" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="21" text-anchor="end">40</text>
+<text x="954" y="311" fill="#65777a" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="middle">/</text>
+<text x="968" y="311" fill="#a83f1e" font-family="Noto Sans CJK SC, sans-serif" font-weight="600" font-size="18" text-anchor="start">8</text>
+<text x="36" y="359" fill="#173340" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="18" text-anchor="start">Qwen</text>
+<rect x="233" y="331" width="154" height="41" rx="5" fill="#e9edf1"/>
+<text x="297" y="359" fill="#006457" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="21" text-anchor="end">0</text>
+<text x="310" y="358" fill="#65777a" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="middle">/</text>
+<text x="324" y="358" fill="#a83f1e" font-family="Noto Sans CJK SC, sans-serif" font-weight="600" font-size="18" text-anchor="start">9</text>
+<rect x="394" y="331" width="154" height="41" rx="5" fill="#d5ece4"/>
+<text x="458" y="359" fill="#006457" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="21" text-anchor="end">11</text>
+<text x="471" y="358" fill="#65777a" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="middle">/</text>
+<text x="485" y="358" fill="#a83f1e" font-family="Noto Sans CJK SC, sans-serif" font-weight="600" font-size="18" text-anchor="start">9</text>
+<rect x="555" y="331" width="154" height="41" rx="5" fill="#d5ece4"/>
+<text x="619" y="359" fill="#006457" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="21" text-anchor="end">16</text>
+<text x="632" y="358" fill="#65777a" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="middle">/</text>
+<text x="646" y="358" fill="#a83f1e" font-family="Noto Sans CJK SC, sans-serif" font-weight="600" font-size="18" text-anchor="start">9</text>
+<rect x="716" y="331" width="154" height="41" rx="5" fill="#d5ece4"/>
+<text x="780" y="359" fill="#006457" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="21" text-anchor="end">16</text>
+<text x="793" y="358" fill="#65777a" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="middle">/</text>
+<text x="807" y="358" fill="#a83f1e" font-family="Noto Sans CJK SC, sans-serif" font-weight="600" font-size="18" text-anchor="start">9</text>
+<rect x="877" y="331" width="154" height="41" rx="5" fill="#b9e1d3"/>
+<text x="941" y="359" fill="#006457" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="21" text-anchor="end">39</text>
+<text x="954" y="358" fill="#65777a" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="middle">/</text>
+<text x="968" y="358" fill="#a83f1e" font-family="Noto Sans CJK SC, sans-serif" font-weight="600" font-size="18" text-anchor="start">9</text>
+<text x="36" y="406" fill="#173340" font-family="Noto Sans CJK SC, sans-serif" font-weight="600" font-size="18" text-anchor="start">Qwen + 工具估值</text>
+<rect x="233" y="378" width="154" height="41" rx="5" fill="#e9edf1"/>
+<text x="297" y="406" fill="#006457" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="21" text-anchor="end">0</text>
+<text x="310" y="405" fill="#65777a" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="middle">/</text>
+<text x="324" y="405" fill="#a83f1e" font-family="Noto Sans CJK SC, sans-serif" font-weight="600" font-size="18" text-anchor="start">9</text>
+<rect x="394" y="378" width="154" height="41" rx="5" fill="#d5ece4"/>
+<text x="458" y="406" fill="#006457" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="21" text-anchor="end">11</text>
+<text x="471" y="405" fill="#65777a" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="middle">/</text>
+<text x="485" y="405" fill="#a83f1e" font-family="Noto Sans CJK SC, sans-serif" font-weight="600" font-size="18" text-anchor="start">9</text>
+<rect x="555" y="378" width="154" height="41" rx="5" fill="#d5ece4"/>
+<text x="619" y="406" fill="#006457" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="21" text-anchor="end">16</text>
+<text x="632" y="405" fill="#65777a" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="middle">/</text>
+<text x="646" y="405" fill="#a83f1e" font-family="Noto Sans CJK SC, sans-serif" font-weight="600" font-size="18" text-anchor="start">9</text>
+<rect x="716" y="378" width="154" height="41" rx="5" fill="#f9e8df"/>
+<text x="780" y="406" fill="#006457" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="21" text-anchor="end">6</text>
+<text x="793" y="405" fill="#65777a" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="middle">/</text>
+<text x="807" y="405" fill="#a83f1e" font-family="Noto Sans CJK SC, sans-serif" font-weight="600" font-size="18" text-anchor="start">9</text>
+<rect x="877" y="378" width="154" height="41" rx="5" fill="#b9e1d3"/>
+<text x="941" y="406" fill="#006457" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="21" text-anchor="end">39</text>
+<text x="954" y="405" fill="#65777a" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="17" text-anchor="middle">/</text>
+<text x="968" y="405" fill="#a83f1e" font-family="Noto Sans CJK SC, sans-serif" font-weight="600" font-size="18" text-anchor="start">9</text>
+<text x="36" y="457" fill="#42596b" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="16" text-anchor="start">有两种工具可选的情况仅 11 次。其余 29 次只有一种工具，8 次在首次选择前已接触工装。</text>
+<text x="36" y="485" fill="#42596b" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="16" text-anchor="start">在 20 秒时限下，价值网络与保守规则均救回 40 次，接管后平均占用时间分别为 9.33 秒和 10.13 秒。</text>
+</svg>

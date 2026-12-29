@@ -2,6 +2,12 @@
 
 [方孔装配与失败分析](panda-assembly/) · [32 条配对结果](panda-assembly/evidence/paired.json) · [抓取与遮挡实验](#lift) · [推理优化](franka-visual/docs/INFERENCE.md)
 
+## [RUA 工具决策 · 剩余时间够不够先侧推？](recovery-budget/)
+
+用同一掉件状态的不同动作结果训练价值网络，在 12 个新来源、48 次掉件上与规则及本地 Qwen 配对比较。18 秒内，保守规则、时间规则、价值网络分别救回 **7、16、16 次**，工装接触分别为 **8、9、8 次**。20 秒内三者均救回 40 次，价值网络平均少占用 0.80 秒。只有 11 次能在两个工具之间选择。19 秒时，给 Qwen 加入估值提示反而少救回了 10 次。
+
+[五种时限下的结果与局限](recovery-budget/) · [价值模型](recovery-budget/value.py) · [工具接口](recovery-budget/rua.py) · [复算汇总](recovery-budget/report.py)
+
 ## [RUA 恢复规划 · 掉件靠近护栏，先侧推还是直接抓？](recovery-clearance/)
 
 12 个新来源，五组配对对照。20 秒内，限幅侧推和重新定位将无工装接触救回从 **37/48 提到 47/48**。逐物理子步检查还发现一次控制周期漏掉的短暂接触。时限缩至 18 秒后，原路径反而多完成 5 次。相同技能下 Qwen 与查表动作一致。
