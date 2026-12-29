@@ -1,0 +1,326 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1420" height="982" viewBox="0 0 1420 982">
+<title>Panda 7E 空抓后，继续尝试还是请求人工？</title>
+<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei","PingFang SC",sans-serif}</style>
+<rect x="0" y="0" width="1420" height="982" fill="#f1f5f8" rx="0"/>
+<text x="48" y="61" font-size="39" fill="#122d40" font-weight="700" text-anchor="start">空抓后，继续尝试还是请求人工？</text>
+<text x="48" y="108" font-size="23" fill="#476075" font-weight="400" text-anchor="start">7E    /    Panda · MuJoCo     同一初态独立运行六种策略     ·     6 套未见料架 × 6 个随机故障任务</text>
+<rect x="40" y="140" width="1340" height="439" fill="white" rx="18"/>
+<text x="73" y="185" font-size="26" fill="#122d40" font-weight="700" text-anchor="start">闭环主测试</text>
+<rect x="372" y="167" width="22" height="19" fill="#00776b" rx="3"/>
+<text x="403" y="185" font-size="19" fill="#476075" font-weight="400" text-anchor="start">按时送达</text>
+<rect x="560" y="167" width="22" height="19" fill="#db8145" rx="3"/>
+<text x="591" y="185" font-size="19" fill="#476075" font-weight="400" text-anchor="start">超时送达</text>
+<rect x="745" y="167" width="22" height="19" fill="#b7c6d4" rx="3"/>
+<text x="776" y="185" font-size="19" fill="#476075" font-weight="400" text-anchor="start">求助</text>
+<text x="1345" y="184" font-size="19" fill="#476075" font-weight="400" text-anchor="end">每行 36 单</text>
+<text x="780" y="234" font-size="20" fill="#476075" font-weight="400" text-anchor="middle">按时</text>
+<text x="890" y="234" font-size="20" fill="#476075" font-weight="400" text-anchor="middle">最终送达</text>
+<text x="1008" y="234" font-size="20" fill="#476075" font-weight="400" text-anchor="middle">求助</text>
+<text x="1110" y="234" font-size="20" fill="#476075" font-weight="400" text-anchor="middle">误发</text>
+<text x="1258" y="234" font-size="20" fill="#476075" font-weight="400" text-anchor="middle">平均占用</text>
+<text x="74" y="234" font-size="20" fill="#476075" font-weight="400" text-anchor="start">恢复策略</text>
+<path d="M73,248 L1345,248" stroke="#d6e2e9" stroke-width="1.5" fill="none"/>
+<text x="74" y="284" font-size="22" fill="#122d40" font-weight="400" text-anchor="start">始终重抓</text>
+<rect x="303" y="264" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="314" y="264" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="325" y="264" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="336" y="264" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="347" y="264" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="358" y="264" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="369" y="264" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="380" y="264" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="391" y="264" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="402" y="264" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="413" y="264" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="424" y="264" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="435" y="264" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="446" y="264" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="457" y="264" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="468" y="264" width="9" height="23" fill="#db8145" rx="2"/>
+<rect x="479" y="264" width="9" height="23" fill="#db8145" rx="2"/>
+<rect x="490" y="264" width="9" height="23" fill="#db8145" rx="2"/>
+<rect x="501" y="264" width="9" height="23" fill="#db8145" rx="2"/>
+<rect x="512" y="264" width="9" height="23" fill="#db8145" rx="2"/>
+<rect x="523" y="264" width="9" height="23" fill="#db8145" rx="2"/>
+<rect x="534" y="264" width="9" height="23" fill="#db8145" rx="2"/>
+<rect x="545" y="264" width="9" height="23" fill="#db8145" rx="2"/>
+<rect x="556" y="264" width="9" height="23" fill="#db8145" rx="2"/>
+<rect x="567" y="264" width="9" height="23" fill="#db8145" rx="2"/>
+<rect x="578" y="264" width="9" height="23" fill="#db8145" rx="2"/>
+<rect x="589" y="264" width="9" height="23" fill="#db8145" rx="2"/>
+<rect x="600" y="264" width="9" height="23" fill="#db8145" rx="2"/>
+<rect x="611" y="264" width="9" height="23" fill="#db8145" rx="2"/>
+<rect x="622" y="264" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="633" y="264" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="644" y="264" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="655" y="264" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="666" y="264" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="677" y="264" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="688" y="264" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<text x="780" y="284" font-size="23" fill="#122d40" font-weight="400" text-anchor="middle">15</text>
+<text x="890" y="284" font-size="23" fill="#122d40" font-weight="400" text-anchor="middle">29</text>
+<text x="1008" y="284" font-size="23" fill="#122d40" font-weight="400" text-anchor="middle">7</text>
+<text x="1110" y="284" font-size="23" fill="#122d40" font-weight="400" text-anchor="middle">0</text>
+<text x="1258" y="284" font-size="23" fill="#122d40" font-weight="400" text-anchor="middle">12.33 s</text>
+<text x="74" y="336" font-size="22" fill="#122d40" font-weight="400" text-anchor="start">138 拍规则</text>
+<rect x="303" y="316" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="314" y="316" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="325" y="316" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="336" y="316" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="347" y="316" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="358" y="316" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="369" y="316" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="380" y="316" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="391" y="316" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="402" y="316" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="413" y="316" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="424" y="316" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="435" y="316" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="446" y="316" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="457" y="316" width="9" height="23" fill="#db8145" rx="2"/>
+<rect x="468" y="316" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="479" y="316" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="490" y="316" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="501" y="316" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="512" y="316" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="523" y="316" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="534" y="316" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="545" y="316" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="556" y="316" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="567" y="316" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="578" y="316" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="589" y="316" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="600" y="316" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="611" y="316" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="622" y="316" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="633" y="316" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="644" y="316" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="655" y="316" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="666" y="316" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="677" y="316" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="688" y="316" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<text x="780" y="336" font-size="23" fill="#122d40" font-weight="400" text-anchor="middle">14</text>
+<text x="890" y="336" font-size="23" fill="#122d40" font-weight="400" text-anchor="middle">15</text>
+<text x="1008" y="336" font-size="23" fill="#122d40" font-weight="400" text-anchor="middle">21</text>
+<text x="1110" y="336" font-size="23" fill="#122d40" font-weight="400" text-anchor="middle">0</text>
+<text x="1258" y="336" font-size="23" fill="#122d40" font-weight="400" text-anchor="middle">8.85 s</text>
+<text x="74" y="388" font-size="22" fill="#122d40" font-weight="400" text-anchor="start">7D 重抓打分器</text>
+<rect x="303" y="368" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="314" y="368" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="325" y="368" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="336" y="368" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="347" y="368" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="358" y="368" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="369" y="368" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="380" y="368" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="391" y="368" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="402" y="368" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="413" y="368" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="424" y="368" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="435" y="368" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="446" y="368" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="457" y="368" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="468" y="368" width="9" height="23" fill="#db8145" rx="2"/>
+<rect x="479" y="368" width="9" height="23" fill="#db8145" rx="2"/>
+<rect x="490" y="368" width="9" height="23" fill="#db8145" rx="2"/>
+<rect x="501" y="368" width="9" height="23" fill="#db8145" rx="2"/>
+<rect x="512" y="368" width="9" height="23" fill="#db8145" rx="2"/>
+<rect x="523" y="368" width="9" height="23" fill="#db8145" rx="2"/>
+<rect x="534" y="368" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="545" y="368" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="556" y="368" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="567" y="368" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="578" y="368" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="589" y="368" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="600" y="368" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="611" y="368" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="622" y="368" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="633" y="368" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="644" y="368" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="655" y="368" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="666" y="368" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="677" y="368" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="688" y="368" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<text x="780" y="388" font-size="23" fill="#122d40" font-weight="400" text-anchor="middle">15</text>
+<text x="890" y="388" font-size="23" fill="#122d40" font-weight="400" text-anchor="middle">21</text>
+<text x="1008" y="388" font-size="23" fill="#122d40" font-weight="400" text-anchor="middle">15</text>
+<text x="1110" y="388" font-size="23" fill="#122d40" font-weight="400" text-anchor="middle">0</text>
+<text x="1258" y="388" font-size="23" fill="#122d40" font-weight="400" text-anchor="middle">10.17 s</text>
+<text x="74" y="440" font-size="22" fill="#122d40" font-weight="400" text-anchor="start">两步 · 点估计</text>
+<rect x="303" y="420" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="314" y="420" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="325" y="420" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="336" y="420" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="347" y="420" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="358" y="420" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="369" y="420" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="380" y="420" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="391" y="420" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="402" y="420" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="413" y="420" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="424" y="420" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="435" y="420" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="446" y="420" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="457" y="420" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="468" y="420" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="479" y="420" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="490" y="420" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="501" y="420" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="512" y="420" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="523" y="420" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="534" y="420" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="545" y="420" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="556" y="420" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="567" y="420" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="578" y="420" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="589" y="420" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="600" y="420" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="611" y="420" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="622" y="420" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="633" y="420" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="644" y="420" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="655" y="420" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="666" y="420" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="677" y="420" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="688" y="420" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<text x="780" y="440" font-size="23" fill="#122d40" font-weight="400" text-anchor="middle">15</text>
+<text x="890" y="440" font-size="23" fill="#122d40" font-weight="400" text-anchor="middle">15</text>
+<text x="1008" y="440" font-size="23" fill="#122d40" font-weight="400" text-anchor="middle">21</text>
+<text x="1110" y="440" font-size="23" fill="#122d40" font-weight="400" text-anchor="middle">0</text>
+<text x="1258" y="440" font-size="23" fill="#122d40" font-weight="400" text-anchor="middle">8.89 s</text>
+<text x="74" y="492" font-size="22" fill="#122d40" font-weight="400" text-anchor="start">单步 · 含不确定性</text>
+<rect x="303" y="472" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="314" y="472" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="325" y="472" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="336" y="472" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="347" y="472" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="358" y="472" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="369" y="472" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="380" y="472" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="391" y="472" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="402" y="472" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="413" y="472" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="424" y="472" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="435" y="472" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="446" y="472" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="457" y="472" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="468" y="472" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="479" y="472" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="490" y="472" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="501" y="472" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="512" y="472" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="523" y="472" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="534" y="472" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="545" y="472" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="556" y="472" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="567" y="472" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="578" y="472" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="589" y="472" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="600" y="472" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="611" y="472" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="622" y="472" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="633" y="472" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="644" y="472" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="655" y="472" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="666" y="472" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="677" y="472" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="688" y="472" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<text x="780" y="492" font-size="23" fill="#122d40" font-weight="400" text-anchor="middle">15</text>
+<text x="890" y="492" font-size="23" fill="#122d40" font-weight="400" text-anchor="middle">15</text>
+<text x="1008" y="492" font-size="23" fill="#122d40" font-weight="400" text-anchor="middle">21</text>
+<text x="1110" y="492" font-size="23" fill="#122d40" font-weight="400" text-anchor="middle">0</text>
+<text x="1258" y="492" font-size="23" fill="#122d40" font-weight="400" text-anchor="middle">8.89 s</text>
+<rect x="59" y="511" width="1301" height="47" fill="#e1f4ef" rx="8"/>
+<text x="74" y="544" font-size="22" fill="#00776b" font-weight="700" text-anchor="start">两步 · 含不确定性</text>
+<rect x="303" y="524" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="314" y="524" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="325" y="524" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="336" y="524" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="347" y="524" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="358" y="524" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="369" y="524" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="380" y="524" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="391" y="524" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="402" y="524" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="413" y="524" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="424" y="524" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="435" y="524" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="446" y="524" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="457" y="524" width="9" height="23" fill="#00776b" rx="2"/>
+<rect x="468" y="524" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="479" y="524" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="490" y="524" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="501" y="524" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="512" y="524" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="523" y="524" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="534" y="524" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="545" y="524" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="556" y="524" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="567" y="524" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="578" y="524" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="589" y="524" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="600" y="524" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="611" y="524" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="622" y="524" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="633" y="524" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="644" y="524" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="655" y="524" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="666" y="524" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="677" y="524" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<rect x="688" y="524" width="9" height="23" fill="#b7c6d4" rx="2"/>
+<text x="780" y="544" font-size="23" fill="#122d40" font-weight="700" text-anchor="middle">15</text>
+<text x="890" y="544" font-size="23" fill="#122d40" font-weight="700" text-anchor="middle">15</text>
+<text x="1008" y="544" font-size="23" fill="#122d40" font-weight="700" text-anchor="middle">21</text>
+<text x="1110" y="544" font-size="23" fill="#122d40" font-weight="700" text-anchor="middle">0</text>
+<text x="1258" y="544" font-size="23" fill="#122d40" font-weight="700" text-anchor="middle">8.89 s</text>
+<rect x="40" y="602" width="802" height="322" fill="white" rx="18"/>
+<rect x="862" y="602" width="518" height="322" fill="white" rx="18"/>
+<text x="72" y="647" font-size="24" fill="#122d40" font-weight="700" text-anchor="start">空抓时给多少时间，会错过本可救回的订单？</text>
+<text x="72" y="684" font-size="18" fill="#476075" font-weight="400" text-anchor="start">固定观测和调度的离线重评分，纵轴为过早求助单数</text>
+<rect x="391" y="711" width="22" height="5" fill="#b45318" rx="0"/>
+<text x="421" y="721" font-size="17" fill="#b45318" font-weight="700" text-anchor="start">7D</text>
+<rect x="491" y="711" width="22" height="5" fill="#2761a0" rx="0"/>
+<text x="521" y="721" font-size="17" fill="#2761a0" font-weight="700" text-anchor="start">138 拍规则</text>
+<rect x="663" y="711" width="22" height="5" fill="#00776b" rx="0"/>
+<text x="693" y="721" font-size="17" fill="#00776b" font-weight="700" text-anchor="start">两步分布</text>
+<path d="M100,863.0 L799,863.0" stroke="#d6e2e9" stroke-width="1.5" fill="none"/>
+<text x="87" y="869.0" font-size="16" fill="#476075" font-weight="400" text-anchor="end">0</text>
+<path d="M100,802.5 L799,802.5" stroke="#d6e2e9" stroke-width="1.5" fill="none"/>
+<text x="87" y="808.5" font-size="16" fill="#476075" font-weight="400" text-anchor="end">6</text>
+<path d="M100,742.0 L799,742.0" stroke="#d6e2e9" stroke-width="1.5" fill="none"/>
+<text x="87" y="748.0" font-size="16" fill="#476075" font-weight="400" text-anchor="end">12</text>
+<text x="100.0" y="889" font-size="16" fill="#476075" font-weight="400" text-anchor="middle">120</text>
+<text x="216.5" y="889" font-size="16" fill="#476075" font-weight="400" text-anchor="middle">135</text>
+<text x="333.0" y="889" font-size="16" fill="#476075" font-weight="400" text-anchor="middle">150</text>
+<text x="449.5" y="889" font-size="16" fill="#476075" font-weight="400" text-anchor="middle">165</text>
+<text x="566.0" y="889" font-size="16" fill="#476075" font-weight="400" text-anchor="middle">180</text>
+<text x="682.5" y="889" font-size="16" fill="#476075" font-weight="400" text-anchor="middle">195</text>
+<text x="799.0" y="889" font-size="16" fill="#476075" font-weight="400" text-anchor="middle">210</text>
+<text x="447" y="916" font-size="16" fill="#476075" font-weight="400" text-anchor="middle">首次空抓后的剩余拍数   ·   20 拍 = 1 秒</text>
+<polyline points="100.00,863.00 107.77,863.00 115.53,863.00 123.30,863.00 131.07,863.00 138.83,863.00 146.60,863.00 154.37,863.00 162.13,863.00 169.90,852.92 177.67,852.92 185.43,852.92 193.20,842.83 200.97,832.75 208.73,832.75 216.50,832.75 224.27,832.75 232.03,842.83 239.80,842.83 247.57,832.75 255.33,832.75 263.10,832.75 270.87,832.75 278.63,832.75 286.40,832.75 294.17,822.67 301.93,822.67 309.70,822.67 317.47,822.67 325.23,822.67 333.00,822.67 340.77,822.67 348.53,822.67 356.30,822.67 364.07,822.67 371.83,822.67 379.60,822.67 387.37,822.67 395.13,822.67 402.90,822.67 410.67,832.75 418.43,842.83 426.20,842.83 433.97,842.83 441.73,842.83 449.50,842.83 457.27,842.83 465.03,842.83 472.80,842.83 480.57,842.83 488.33,842.83 496.10,852.92 503.87,852.92 511.63,852.92 519.40,852.92 527.17,842.83 534.93,842.83 542.70,852.92 550.47,852.92 558.23,852.92 566.00,852.92 573.77,852.92 581.53,852.92 589.30,842.83 597.07,842.83 604.83,842.83 612.60,842.83 620.37,842.83 628.13,842.83 635.90,842.83 643.67,852.92 651.43,842.83 659.20,842.83 666.97,842.83 674.73,842.83 682.50,842.83 690.27,842.83 698.03,842.83 705.80,842.83 713.57,842.83 721.33,842.83 729.10,842.83 736.87,832.75 744.63,832.75 752.40,842.83 760.17,842.83 767.93,842.83 775.70,842.83 783.47,842.83 791.23,842.83 799.00,842.83" fill="none" stroke="#b45318" stroke-width="3.6" stroke-linejoin="round"/>
+<polyline points="100.00,863.00 107.77,863.00 115.53,863.00 123.30,863.00 131.07,863.00 138.83,852.92 146.60,852.92 154.37,852.92 162.13,852.92 169.90,832.75 177.67,832.75 185.43,822.67 193.20,812.58 200.97,772.25 208.73,772.25 216.50,772.25 224.27,772.25 232.03,742.00 239.80,863.00 247.57,863.00 255.33,863.00 263.10,863.00 270.87,863.00 278.63,863.00 286.40,863.00 294.17,863.00 301.93,863.00 309.70,863.00 317.47,863.00 325.23,863.00 333.00,863.00 340.77,863.00 348.53,863.00 356.30,863.00 364.07,863.00 371.83,863.00 379.60,863.00 387.37,863.00 395.13,863.00 402.90,863.00 410.67,863.00 418.43,863.00 426.20,863.00 433.97,863.00 441.73,863.00 449.50,863.00 457.27,863.00 465.03,863.00 472.80,863.00 480.57,863.00 488.33,863.00 496.10,863.00 503.87,863.00 511.63,863.00 519.40,863.00 527.17,852.92 534.93,852.92 542.70,852.92 550.47,852.92 558.23,842.83 566.00,842.83 573.77,832.75 581.53,822.67 589.30,812.58 597.07,812.58 604.83,802.50 612.60,852.92 620.37,863.00 628.13,863.00 635.90,863.00 643.67,863.00 651.43,863.00 659.20,863.00 666.97,863.00 674.73,863.00 682.50,863.00 690.27,863.00 698.03,863.00 705.80,863.00 713.57,863.00 721.33,863.00 729.10,863.00 736.87,863.00 744.63,863.00 752.40,863.00 760.17,863.00 767.93,863.00 775.70,863.00 783.47,863.00 791.23,863.00 799.00,863.00" fill="none" stroke="#2761a0" stroke-width="3.6" stroke-linejoin="round"/>
+<polyline points="100.00,863.00 107.77,863.00 115.53,863.00 123.30,863.00 131.07,863.00 138.83,863.00 146.60,863.00 154.37,863.00 162.13,863.00 169.90,852.92 177.67,863.00 185.43,863.00 193.20,863.00 200.97,863.00 208.73,863.00 216.50,863.00 224.27,863.00 232.03,863.00 239.80,863.00 247.57,863.00 255.33,863.00 263.10,863.00 270.87,863.00 278.63,863.00 286.40,863.00 294.17,863.00 301.93,863.00 309.70,863.00 317.47,863.00 325.23,863.00 333.00,863.00 340.77,863.00 348.53,863.00 356.30,863.00 364.07,863.00 371.83,863.00 379.60,863.00 387.37,863.00 395.13,863.00 402.90,863.00 410.67,863.00 418.43,863.00 426.20,863.00 433.97,863.00 441.73,863.00 449.50,863.00 457.27,863.00 465.03,863.00 472.80,863.00 480.57,863.00 488.33,863.00 496.10,863.00 503.87,863.00 511.63,863.00 519.40,863.00 527.17,863.00 534.93,863.00 542.70,863.00 550.47,863.00 558.23,863.00 566.00,863.00 573.77,863.00 581.53,863.00 589.30,863.00 597.07,863.00 604.83,863.00 612.60,863.00 620.37,863.00 628.13,863.00 635.90,863.00 643.67,863.00 651.43,863.00 659.20,863.00 666.97,863.00 674.73,863.00 682.50,863.00 690.27,863.00 698.03,863.00 705.80,863.00 713.57,863.00 721.33,863.00 729.10,863.00 736.87,863.00 744.63,863.00 752.40,863.00 760.17,863.00 767.93,863.00 775.70,863.00 783.47,863.00 791.23,863.00 799.00,863.00" fill="none" stroke="#00776b" stroke-width="3.6" stroke-linejoin="round"/>
+<text x="893" y="647" font-size="25" fill="#122d40" font-weight="700" text-anchor="start">追加测试  /  临界时限</text>
+<text x="893" y="684" font-size="18" fill="#476075" font-weight="400" text-anchor="start">另 6 套料架，12 单独立闭环任务</text>
+<text x="1126" y="732" font-size="19" fill="#476075" font-weight="400" text-anchor="middle">按时</text>
+<text x="1205" y="732" font-size="19" fill="#476075" font-weight="400" text-anchor="middle">求助</text>
+<text x="1302" y="732" font-size="19" fill="#476075" font-weight="400" text-anchor="middle">占用</text>
+<path d="M894,744 L1346,744" stroke="#d6e2e9" stroke-width="1.5" fill="none"/>
+<text x="893" y="778" font-size="19" fill="#122d40" font-weight="400" text-anchor="start">始终重抓</text>
+<text x="1126" y="778" font-size="19" fill="#122d40" font-weight="400" text-anchor="middle">7</text>
+<text x="1205" y="778" font-size="19" fill="#122d40" font-weight="400" text-anchor="middle">2</text>
+<text x="1302" y="778" font-size="19" fill="#122d40" font-weight="400" text-anchor="middle">12.12 s</text>
+<text x="893" y="818" font-size="19" fill="#122d40" font-weight="400" text-anchor="start">138 拍规则</text>
+<text x="1126" y="818" font-size="19" fill="#122d40" font-weight="400" text-anchor="middle">6</text>
+<text x="1205" y="818" font-size="19" fill="#122d40" font-weight="400" text-anchor="middle">6</text>
+<text x="1302" y="818" font-size="19" fill="#122d40" font-weight="400" text-anchor="middle">9.05 s</text>
+<text x="893" y="858" font-size="19" fill="#122d40" font-weight="400" text-anchor="start">7D 重抓打分器</text>
+<text x="1126" y="858" font-size="19" fill="#122d40" font-weight="400" text-anchor="middle">6</text>
+<text x="1205" y="858" font-size="19" fill="#122d40" font-weight="400" text-anchor="middle">4</text>
+<text x="1302" y="858" font-size="19" fill="#122d40" font-weight="400" text-anchor="middle">11.01 s</text>
+<text x="893" y="898" font-size="19" fill="#00776b" font-weight="700" text-anchor="start">两步 · 含不确定性</text>
+<text x="1126" y="898" font-size="19" fill="#122d40" font-weight="700" text-anchor="middle">7</text>
+<text x="1205" y="898" font-size="19" fill="#122d40" font-weight="700" text-anchor="middle">5</text>
+<text x="1302" y="898" font-size="19" fill="#122d40" font-weight="700" text-anchor="middle">9.80 s</text>
+<text x="46" y="961" font-size="18" fill="#476075" font-weight="400" text-anchor="start">过早求助按相同前缀下始终重抓能按时送达判定。占用包括失败与提前退出，不含人工处理。离线诊断不增加闭环样本量。</text>
+</svg>
