@@ -2,6 +2,18 @@
 
 [方孔装配与失败分析](panda-assembly/) · [32 条配对结果](panda-assembly/evidence/paired.json) · [抓取与遮挡实验](#lift) · [推理优化](franka-visual/docs/INFERENCE.md)
 
+## [RUA 持续在线自校准 · 值得再花 0.60 秒复测吗？](recovery-adaptive/)
+
+Panda 在移动托盘分拣时，用闭爪和松爪反馈判断是否需要复测，再决定是否采纳新校准。8 套新料架、两种此前未用的工件排列、64 个随机漂移或反向故障订单中，7H 按时恢复 **31 单**，固定复测 **29 单**，自适应复测 **33 单**。自适应组将固定组的 39 次复测降至 12 次，空抓订单从 4 单降至 0 单。相对 7H 的恢复率差仍有不确定性。另测了 90 和 260 ms 链路延迟，以及屏蔽松爪反馈后重训的效果。
+
+[配对结果与局限](recovery-adaptive/) · [训练](recovery-adaptive/fit_i.py) · [RUA 工具选择](recovery-adaptive/policy_i.py) · [结果图](recovery-adaptive/results.svg) · [匿名汇总](recovery-adaptive/evidence.json)
+
+## [RUA 鲁棒主动诊断 · 当传感器偏低时，夹爪真的卡住了吗？](recovery-calibration/)
+
+7H 从自检的四段读数中估计差分偏移，结合两次探测的联合后验重新规划。在另一批 48 个带偏差的故障订单中，未校准完成 **19 单**，均值和鲁棒校准均完成 **21 单**。鲁棒校准将偏移估计 MAE 从 3.21 降至 1.70 mm。自检后偏差反向时，旧参考会误导诊断，这也促成了 7I 的任务中复测。
+
+[校准方法与消融](recovery-calibration/) · [结果图](recovery-calibration/results.svg) · [匿名汇总](recovery-calibration/evidence.json)
+
 ## [RUA 主动诊断 · 夹爪报警后，值得花 0.45 秒试一下吗？](recovery-belief/)
 
 用 128 条物理仿真轨迹训练和校准夹爪观测模型。Panda 根据探测回执更新故障概率，再结合剩余时间选择抓取、复位或求助。六套新料架上，强规则按时恢复 **15/48**，冻结的 7F 多步和 7G 主动诊断均为 **23/48**。相比 7F，主动诊断将出现空抓的订单从 **15 单降至 6 单**，平均少占用 0.76 秒，求助仍为 23 单。另做差分读数偏移测试，发现 3 次本可按时完成的求助，并从相同求助点继续执行予以验证。

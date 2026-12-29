@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1220" viewBox="0 0 1500 1220" role="img">
+<title>7I 主动诊断与在线校准的配对结果</title>
+<desc>主批任务表现、两种不同偏差的恢复情况、共同首次探测的估计误差与工具调度压力测试。</desc>
+<g font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif">
+<rect x="0" y="0" width="1500.00" height="1220" rx="0" fill="#F0F5F7"/>
+<text x="53" y="51" font-size="20" fill="#007564" text-anchor="start" font-weight="700">RECOVERY LAB     /     7I      ·      PANDA   ×   MUJOCO</text>
+<text x="1448" y="51" font-size="21" fill="#485F72" text-anchor="end" font-weight="700">8 个新物理布局     /     64 个故障订单     /     3 种策略</text>
+<text x="51" y="116" font-size="44" fill="#142D42" text-anchor="start" font-weight="700">传感器漂移与偏差反向下，何时值得复测？</text>
+<text x="54" y="163" font-size="23" fill="#485F72" text-anchor="start" font-weight="400">主批每单从相同初态运行三次。复测计入停驻和调度等待。自适应策略可以拒绝新估计。</text>
+<rect x="36" y="194" width="1428.00" height="334" rx="17" fill="white"/>
+<text x="67" y="246" font-size="21" fill="#007564" text-anchor="start" font-weight="700">01</text>
+<text x="116" y="246" font-size="26" fill="#142D42" text-anchor="start" font-weight="700">按时安全恢复与介入代价</text>
+<text x="1432" y="246" font-size="20" fill="#485F72" text-anchor="end" font-weight="400">空抓、求助和复测按订单去重，可相互重叠</text>
+<text x="68" y="293" font-size="21" fill="#485F72" text-anchor="start" font-weight="400">策略</text>
+<text x="278" y="293" font-size="21" fill="#485F72" text-anchor="start" font-weight="400">按时恢复  /  全部订单</text>
+<text x="786" y="293" font-size="21" fill="#485F72" text-anchor="middle" font-weight="400">误发</text>
+<text x="916" y="293" font-size="21" fill="#485F72" text-anchor="middle" font-weight="400">空抓</text>
+<text x="1046" y="293" font-size="21" fill="#485F72" text-anchor="middle" font-weight="400">求助</text>
+<text x="1176" y="293" font-size="21" fill="#485F72" text-anchor="middle" font-weight="400">复测</text>
+<text x="1350" y="293" font-size="21" fill="#485F72" text-anchor="middle" font-weight="400">平均占用</text>
+<rect x="68" y="310" width="1364.00" height="2" rx="0" fill="#D6E2E9"/>
+<text x="68" y="355" font-size="25" fill="#805536" text-anchor="start" font-weight="700">7H</text>
+<rect x="278" y="333" width="239.00" height="20" rx="3" fill="#E9EFF3"/>
+<rect x="278" y="333" width="115.77" height="20" rx="3" fill="#805536"/>
+<text x="538" y="355" font-size="24" fill="#142D42" text-anchor="start" font-weight="700">31/64</text>
+<text x="704" y="355" font-size="22" fill="#805536" text-anchor="end" font-weight="700">48.4%</text>
+<text x="786" y="355" font-size="25" fill="#142D42" text-anchor="middle" font-weight="400">0</text>
+<text x="916" y="355" font-size="25" fill="#142D42" text-anchor="middle" font-weight="400">4</text>
+<text x="1046" y="355" font-size="25" fill="#142D42" text-anchor="middle" font-weight="400">33</text>
+<text x="1176" y="355" font-size="25" fill="#142D42" text-anchor="middle" font-weight="400">0</text>
+<text x="1350" y="355" font-size="25" fill="#142D42" text-anchor="middle" font-weight="400">6.50 s</text>
+<text x="68" y="423" font-size="25" fill="#325EAC" text-anchor="start" font-weight="700">固定复测</text>
+<rect x="278" y="401" width="239.00" height="20" rx="3" fill="#E9EFF3"/>
+<rect x="278" y="401" width="108.30" height="20" rx="3" fill="#325EAC"/>
+<text x="538" y="423" font-size="24" fill="#142D42" text-anchor="start" font-weight="700">29/64</text>
+<text x="704" y="423" font-size="22" fill="#325EAC" text-anchor="end" font-weight="700">45.3%</text>
+<text x="786" y="423" font-size="25" fill="#142D42" text-anchor="middle" font-weight="400">0</text>
+<text x="916" y="423" font-size="25" fill="#142D42" text-anchor="middle" font-weight="400">4</text>
+<text x="1046" y="423" font-size="25" fill="#142D42" text-anchor="middle" font-weight="400">35</text>
+<text x="1176" y="423" font-size="25" fill="#142D42" text-anchor="middle" font-weight="400">37</text>
+<text x="1350" y="423" font-size="25" fill="#142D42" text-anchor="middle" font-weight="400">6.53 s</text>
+<rect x="53" y="450" width="1394.00" height="61" rx="9" fill="#EAF7F4"/>
+<text x="68" y="491" font-size="25" fill="#007564" text-anchor="start" font-weight="700">自适应复测</text>
+<rect x="278" y="469" width="239.00" height="20" rx="3" fill="#E9EFF3"/>
+<rect x="278" y="469" width="123.23" height="20" rx="3" fill="#007564"/>
+<text x="538" y="491" font-size="24" fill="#142D42" text-anchor="start" font-weight="700">33/64</text>
+<text x="704" y="491" font-size="22" fill="#007564" text-anchor="end" font-weight="700">51.6%</text>
+<text x="786" y="491" font-size="25" fill="#142D42" text-anchor="middle" font-weight="700">0</text>
+<text x="916" y="491" font-size="25" fill="#142D42" text-anchor="middle" font-weight="700">0</text>
+<text x="1046" y="491" font-size="25" fill="#142D42" text-anchor="middle" font-weight="700">31</text>
+<text x="1176" y="491" font-size="25" fill="#142D42" text-anchor="middle" font-weight="700">12</text>
+<text x="1350" y="491" font-size="25" fill="#142D42" text-anchor="middle" font-weight="700">6.49 s</text>
+<rect x="36" y="548" width="703.00" height="321" rx="17" fill="white"/>
+<text x="67" y="599" font-size="21" fill="#007564" text-anchor="start" font-weight="700">02</text>
+<text x="116" y="599" font-size="26" fill="#142D42" text-anchor="start" font-weight="700">按偏差类型分组的恢复数</text>
+<text x="68" y="643" font-size="21" fill="#485F72" text-anchor="start" font-weight="400">策略</text>
+<text x="344" y="643" font-size="21" fill="#485F72" text-anchor="middle" font-weight="400">随机漂移 · 32 单</text>
+<text x="583" y="643" font-size="21" fill="#485F72" text-anchor="middle" font-weight="400">偏差反向 · 32 单</text>
+<rect x="68" y="661" width="637.00" height="2" rx="0" fill="#D6E2E9"/>
+<text x="68" y="707" font-size="23" fill="#805536" text-anchor="start" font-weight="700">7H</text>
+<rect x="243" y="689" width="150.00" height="15" rx="3" fill="#E9EFF3"/>
+<rect x="243" y="689" width="70.31" height="15" rx="3" fill="#805536"/>
+<text x="435" y="707" font-size="23" fill="#142D42" text-anchor="end" font-weight="700">15</text>
+<rect x="482" y="689" width="150.00" height="15" rx="3" fill="#E9EFF3"/>
+<rect x="482" y="689" width="75.00" height="15" rx="3" fill="#805536"/>
+<text x="674" y="707" font-size="23" fill="#142D42" text-anchor="end" font-weight="700">16</text>
+<text x="68" y="766" font-size="23" fill="#325EAC" text-anchor="start" font-weight="700">固定复测</text>
+<rect x="243" y="748" width="150.00" height="15" rx="3" fill="#E9EFF3"/>
+<rect x="243" y="748" width="70.31" height="15" rx="3" fill="#325EAC"/>
+<text x="435" y="766" font-size="23" fill="#142D42" text-anchor="end" font-weight="700">15</text>
+<rect x="482" y="748" width="150.00" height="15" rx="3" fill="#E9EFF3"/>
+<rect x="482" y="748" width="65.62" height="15" rx="3" fill="#325EAC"/>
+<text x="674" y="766" font-size="23" fill="#142D42" text-anchor="end" font-weight="700">14</text>
+<text x="68" y="825" font-size="23" fill="#007564" text-anchor="start" font-weight="700">自适应复测</text>
+<rect x="243" y="807" width="150.00" height="15" rx="3" fill="#E9EFF3"/>
+<rect x="243" y="807" width="70.31" height="15" rx="3" fill="#007564"/>
+<text x="435" y="825" font-size="23" fill="#142D42" text-anchor="end" font-weight="700">15</text>
+<rect x="482" y="807" width="150.00" height="15" rx="3" fill="#E9EFF3"/>
+<rect x="482" y="807" width="84.38" height="15" rx="3" fill="#007564"/>
+<text x="674" y="825" font-size="23" fill="#142D42" text-anchor="end" font-weight="700">18</text>
+<rect x="759" y="548" width="705.00" height="321" rx="17" fill="white"/>
+<text x="790" y="599" font-size="21" fill="#007564" text-anchor="start" font-weight="700">03</text>
+<text x="839" y="599" font-size="26" fill="#142D42" text-anchor="start" font-weight="700">首次探测的偏移估计误差</text>
+<text x="790" y="643" font-size="20" fill="#485F72" text-anchor="start" font-weight="400">三组首探测轨迹一致的 37 单  ·  复测决策后  ·  MAE / mm</text>
+<rect x="790" y="661" width="642.00" height="2" rx="0" fill="#D6E2E9"/>
+<text x="790" y="707" font-size="23" fill="#805536" text-anchor="start" font-weight="700">7H</text>
+<rect x="967" y="689" width="362.00" height="15" rx="3" fill="#E9EFF3"/>
+<rect x="967" y="689" width="342.12" height="15" rx="3" fill="#805536"/>
+<text x="1423" y="707" font-size="23" fill="#142D42" text-anchor="end" font-weight="700">7.56</text>
+<text x="790" y="766" font-size="23" fill="#325EAC" text-anchor="start" font-weight="700">固定复测</text>
+<rect x="967" y="748" width="362.00" height="15" rx="3" fill="#E9EFF3"/>
+<rect x="967" y="748" width="224.59" height="15" rx="3" fill="#325EAC"/>
+<text x="1423" y="766" font-size="23" fill="#142D42" text-anchor="end" font-weight="700">4.96</text>
+<text x="790" y="825" font-size="23" fill="#007564" text-anchor="start" font-weight="700">自适应复测</text>
+<rect x="967" y="807" width="362.00" height="15" rx="3" fill="#E9EFF3"/>
+<rect x="967" y="807" width="262.83" height="15" rx="3" fill="#007564"/>
+<text x="1423" y="825" font-size="23" fill="#142D42" text-anchor="end" font-weight="700">5.81</text>
+<rect x="36" y="889" width="1428.00" height="252" rx="17" fill="white"/>
+<text x="67" y="938" font-size="21" fill="#007564" text-anchor="start" font-weight="700">04</text>
+<text x="116" y="938" font-size="26" fill="#142D42" text-anchor="start" font-weight="700">RTC 压力测试</text>
+<text x="1432" y="938" font-size="20" fill="#485F72" text-anchor="end" font-weight="400">每组复用 16 个订单。分母分别为订单数与工具请求数。</text>
+<text x="68" y="988" font-size="21" fill="#485F72" text-anchor="start" font-weight="400">附加延迟</text>
+<text x="447" y="988" font-size="20" fill="#805536" text-anchor="middle" font-weight="700">7H    按时 / 超时回退</text>
+<text x="841" y="988" font-size="20" fill="#325EAC" text-anchor="middle" font-weight="700">固定复测    按时 / 超时回退</text>
+<text x="1235" y="988" font-size="20" fill="#007564" text-anchor="middle" font-weight="700">自适应复测    按时 / 超时回退</text>
+<rect x="68" y="1003" width="1364.00" height="2" rx="0" fill="#D6E2E9"/>
+<text x="68" y="1041" font-size="22" fill="#142D42" text-anchor="start" font-weight="700">0 ms</text>
+<text x="422" y="1041" font-size="22" fill="#142D42" text-anchor="end" font-weight="700">3/16</text>
+<circle cx="447" cy="1033" r="2.6" fill="#9BAFBA"/>
+<text x="472" y="1041" font-size="22" fill="#485F72" text-anchor="start" font-weight="400">0/47</text>
+<text x="816" y="1041" font-size="22" fill="#142D42" text-anchor="end" font-weight="700">3/16</text>
+<circle cx="841" cy="1033" r="2.6" fill="#9BAFBA"/>
+<text x="866" y="1041" font-size="22" fill="#485F72" text-anchor="start" font-weight="400">0/61</text>
+<text x="1210" y="1041" font-size="22" fill="#142D42" text-anchor="end" font-weight="700">4/16</text>
+<circle cx="1235" cy="1033" r="2.6" fill="#9BAFBA"/>
+<text x="1260" y="1041" font-size="22" fill="#485F72" text-anchor="start" font-weight="400">0/46</text>
+<text x="68" y="1080" font-size="22" fill="#142D42" text-anchor="start" font-weight="700">90 ms</text>
+<text x="422" y="1080" font-size="22" fill="#142D42" text-anchor="end" font-weight="700">4/16</text>
+<circle cx="447" cy="1072" r="2.6" fill="#9BAFBA"/>
+<text x="472" y="1080" font-size="22" fill="#485F72" text-anchor="start" font-weight="400">26/54</text>
+<text x="816" y="1080" font-size="22" fill="#142D42" text-anchor="end" font-weight="700">2/16</text>
+<circle cx="841" cy="1072" r="2.6" fill="#9BAFBA"/>
+<text x="866" y="1080" font-size="22" fill="#485F72" text-anchor="start" font-weight="400">28/62</text>
+<text x="1210" y="1080" font-size="22" fill="#142D42" text-anchor="end" font-weight="700">4/16</text>
+<circle cx="1235" cy="1072" r="2.6" fill="#9BAFBA"/>
+<text x="1260" y="1080" font-size="22" fill="#485F72" text-anchor="start" font-weight="400">22/52</text>
+<text x="68" y="1119" font-size="22" fill="#142D42" text-anchor="start" font-weight="700">260 ms</text>
+<text x="422" y="1119" font-size="22" fill="#142D42" text-anchor="end" font-weight="700">1/16</text>
+<circle cx="447" cy="1111" r="2.6" fill="#9BAFBA"/>
+<text x="472" y="1119" font-size="22" fill="#485F72" text-anchor="start" font-weight="400">41/41</text>
+<text x="816" y="1119" font-size="22" fill="#142D42" text-anchor="end" font-weight="700">1/16</text>
+<circle cx="841" cy="1111" r="2.6" fill="#9BAFBA"/>
+<text x="866" y="1119" font-size="22" fill="#485F72" text-anchor="start" font-weight="400">41/41</text>
+<text x="1210" y="1119" font-size="22" fill="#142D42" text-anchor="end" font-weight="700">1/16</text>
+<circle cx="1235" cy="1111" r="2.6" fill="#9BAFBA"/>
+<text x="1260" y="1119" font-size="22" fill="#485F72" text-anchor="start" font-weight="400">41/41</text>
+<text x="53" y="1190" font-size="21" fill="#485F72" text-anchor="start" font-weight="400">占用从自检结束算到交付或退出。提前求助可能缩短均值。偏移误差以探测时的真实偏移为基准，未复测或拒绝更新时沿用原估计。</text>
+</g></svg>
