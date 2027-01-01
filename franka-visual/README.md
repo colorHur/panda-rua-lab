@@ -30,4 +30,4 @@
 
 [视觉主实验](RESULTS.md) · [实验方案](configs/VISUAL-STUDY-PLAN.md) · [冻结源码](frozen/) · [历史版本差异](docs/DEVELOPMENT.md) · [视频索引](evidence/video-index.json)
 
-原始实验代码保存在 frozen 目录。来源清单中的 published_source_sha256 对应首次[公开归档版本](https://github.com/colorHur/robot-diffusion-policy-lab/tree/a102e9e026371313b12352ac3c088e396aeabbb7/franka-visual)，当前开发版增加了训练变换接口、相机输入筛选和评测矩阵校验。
+来源清单中的 `published_source_sha256` 对应首次[公开归档版本](https://github.com/colorHur/panda-rua-lab/tree/a102e9e026371313b12352ac3c088e396aeabbb7/franka-visual)，当前开发版增加了训练变换接口、相机输入筛选和评测矩阵校验。

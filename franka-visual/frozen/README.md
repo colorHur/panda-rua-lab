@@ -1,5 +1,5 @@
-# 原始实验冻结源码
+# 视觉抓取实验源码快照
 
-这里逐字保存已完成视觉实验manifest中列出的源文件，SHA见../evidence/provenance.json。它们保留原预检临时权重清理行为；不能将发布副本的修复追溯称作已执行实验。
+本目录保存视觉抓取实验实际运行的源码，包括预检阶段清理临时权重的原始逻辑。各文件的 SHA-256 见[来源清单](../evidence/provenance.json)。
 
-根目录scripts/是后续可用的发布副本，公开差异见../evidence/release-adaptations.patch。两个版本不覆盖原本机实验。复现需固定依赖、上游和原数据；没有公开checkpoint或完整轨迹。
+复现实验时，按[环境说明](../docs/REPRODUCING.md)准备固定版本的依赖、上游代码和演示数据，使用[发布版脚本](../scripts/)生成本地权重与轨迹。[发布改动](../evidence/release-adaptations.patch)列出了脚本相对实验快照的变化。
