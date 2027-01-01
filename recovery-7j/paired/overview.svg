@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="330" viewBox="0 0 1024 330" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+  <title id="title">Panda 分拣仿真中的技能选择与推理加速</title>
+  <desc id="desc">两组独立的 MuJoCo 配对实验。在相同的 48 个故障起点，冻结模型、八技能监督微调、规则和规划器分别按时安全交付 3、20、25、26 单。在另一批 72 个起点，CUDA Graph 将模型提议延迟中位数从 90.08 毫秒降至 18.39 毫秒。两组都按时交付 31 单，求助从 38 单减至 26 单，迟到从 3 单增至 15 单。12 单由求助转为迟到交付。</desc>
+  <style>
+    text { font-family: "Noto Sans CJK SC", "PingFang SC", "Microsoft YaHei", "Source Han Sans SC", "WenQuanYi Micro Hei", sans-serif; fill: #153941; }
+    .title { font-size: 24px; font-weight: 700; }
+    .scope { font-size: 17px; fill: #48636a; }
+    .head { font-size: 16px; fill: #48636a; font-weight: 600; }
+    .label { font-size: 19px; }
+    .num { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 19px; font-weight: 600; font-variant-numeric: tabular-nums; }
+    .note { font-size: 17px; }
+    .teal { fill: #00665f; font-weight: 700; }
+    .amber { fill: #9a4d00; font-weight: 700; }
+  </style>
+  <rect width="1024" height="330" fill="#fbfcfc"/>
+  <path d="M495 24V307" fill="none" stroke="#c9d9da" stroke-width="1.5"/>
+  <path d="M28 84H467M524 84H996M28 270H467M524 270H996" fill="none" stroke="#cfddde" stroke-width="1.5"/>
+  <g id="closed">
+    <text x="28" y="40" class="title">八技能选择与按时安全交付</text>
+    <text x="28" y="68" class="scope">MuJoCo 分拣仿真 · 四组共用 48 个故障起点</text>
+    <text x="28" y="112" class="head">决策方式</text>
+    <text x="150" y="112" class="head">按时安全交付率</text>
+    <text x="467" y="112" class="head" text-anchor="end">交付单数</text>
+    <g fill="#e2eaeb">
+      <rect x="150" y="132" width="216" height="14" rx="3"/>
+      <rect x="150" y="166" width="216" height="14" rx="3"/>
+      <rect x="150" y="200" width="216" height="14" rx="3"/>
+      <rect x="150" y="234" width="216" height="14" rx="3"/>
+    </g>
+    <g>
+      <rect x="150" y="132" width="13.5" height="14" rx="3" fill="#bb6b0c"/>
+      <rect x="150" y="166" width="90" height="14" rx="3" fill="#08756c"/>
+      <rect x="150" y="200" width="112.5" height="14" rx="3" fill="#69828a"/>
+      <rect x="150" y="234" width="117" height="14" rx="3" fill="#69828a"/>
+    </g>
+    <g class="label">
+      <text x="28" y="146">冻结模型</text>
+      <text x="28" y="180" class="teal">八技能 SFT</text>
+      <text x="28" y="214">规则策略</text>
+      <text x="28" y="248">规划器</text>
+    </g>
+    <g class="num" text-anchor="end">
+      <text x="467" y="146">3/48</text>
+      <text x="467" y="180" class="teal">20/48</text>
+      <text x="467" y="214">25/48</text>
+      <text x="467" y="248">26/48</text>
+    </g>
+    <text x="28" y="304" class="note">按时交付中，冻结组 3 单、微调组 2 单触发过规则回退。</text>
+  </g>
+  <g id="timing">
+    <text x="524" y="40" class="title">CUDA Graph 提速后的订单结果</text>
+    <text x="524" y="68" class="scope">另一批 72 个故障起点 · 同一微调模型</text>
+    <g class="head">
+      <text x="524" y="112">指标</text>
+      <text x="760" y="112" text-anchor="middle">常规推理</text>
+      <text x="930" y="112" text-anchor="middle">CUDA Graph</text>
+    </g>
+    <g class="label">
+      <text x="524" y="146">模型提议延迟 P50</text>
+      <text x="524" y="180">按时安全交付</text>
+      <text x="524" y="214">求助</text>
+      <text x="524" y="248">迟到交付</text>
+    </g>
+    <g class="num" text-anchor="middle">
+      <text x="760" y="146">90.08 ms</text><text x="930" y="146" class="teal">18.39 ms</text>
+      <text x="760" y="180">31/72</text><text x="930" y="180">31/72</text>
+      <text x="760" y="214">38</text><text x="930" y="214">26</text>
+      <text x="760" y="248">3</text><text x="930" y="248" class="amber">15</text>
+    </g>
+    <g stroke="#6c8387" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path d="M835 139h19m-6 -5 6 5 -6 5"/>
+      <path d="M835 173h19m-6 -5 6 5 -6 5"/>
+      <path d="M835 207h19m-6 -5 6 5 -6 5"/>
+      <path d="M835 241h19m-6 -5 6 5 -6 5"/>
+    </g>
+    <text x="524" y="304" class="note amber">12 单由求助转为迟到交付，按时交付仍为 31 单。</text>
+  </g>
+</svg>
