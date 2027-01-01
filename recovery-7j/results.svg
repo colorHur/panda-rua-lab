@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 512" width="1060" height="512" role="img" aria-labelledby="title desc">
+<title id="title">推理时限和完工预算的两次配对实验</title>
+<desc id="desc">按时、迟到和求助的数量。每次实验各有 72 个故障起点，两批独立。</desc>
+<rect width="1060" height="512" rx="20" fill="#f5f9fa"/>
+<g font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<text x="34" y="44" font-size="19" font-weight="700" fill="#00796e" text-anchor="start">PANDA   /   移动托盘分拣</text>
+<text x="34" y="77" font-size="21" font-weight="500" fill="#415f6b" text-anchor="start">每组 72 个故障起点，组内配对比较</text>
+<rect x="744" y="57" width="15" height="15" fill="#00796e"/>
+<text x="789" y="72" font-size="19" font-weight="600" fill="#415f6b" text-anchor="middle">按时</text>
+<rect x="850" y="57" width="15" height="15" fill="#d86b32"/>
+<text x="895" y="72" font-size="19" font-weight="600" fill="#415f6b" text-anchor="middle">迟到</text>
+<rect x="950" y="57" width="15" height="15" fill="#b8c9d4"/>
+<text x="995" y="72" font-size="19" font-weight="600" fill="#415f6b" text-anchor="middle">求助</text>
+<text x="34" y="134" font-size="24" font-weight="700" fill="#102f3b" text-anchor="start">01    缩短提案延迟</text>
+<text x="36" y="184" font-size="20" font-weight="500" fill="#102f3b" text-anchor="start">常规推理   90.08 ms</text>
+<rect x="262" y="165" width="186" height="24" fill="#00796e"/>
+<text x="782" y="185" font-size="24" font-weight="700" fill="#102f3b" text-anchor="middle">31</text>
+<rect x="448" y="165" width="18" height="24" fill="#d86b32"/>
+<text x="888" y="185" font-size="24" font-weight="700" fill="#102f3b" text-anchor="middle">3</text>
+<rect x="466" y="165" width="228" height="24" fill="#b8c9d4"/>
+<text x="988" y="185" font-size="24" font-weight="700" fill="#102f3b" text-anchor="middle">38</text>
+<text x="36" y="227" font-size="20" font-weight="500" fill="#102f3b" text-anchor="start">计算图       18.39 ms</text>
+<rect x="262" y="208" width="186" height="24" fill="#00796e"/>
+<text x="782" y="228" font-size="24" font-weight="700" fill="#102f3b" text-anchor="middle">31</text>
+<rect x="448" y="208" width="90" height="24" fill="#d86b32"/>
+<text x="888" y="228" font-size="24" font-weight="700" fill="#102f3b" text-anchor="middle">15</text>
+<rect x="538" y="208" width="156" height="24" fill="#b8c9d4"/>
+<text x="988" y="228" font-size="24" font-weight="700" fill="#102f3b" text-anchor="middle">26</text>
+<text x="35" y="265" font-size="19" font-weight="400" fill="#415f6b" text-anchor="start">模型提案的中位延迟缩短，12 单从求助变为迟到。两组按时交付的起点相同。</text>
+<rect x="34" y="290" width="992" height="1" fill="#c5d6dc"/>
+<text x="34" y="333" font-size="24" font-weight="700" fill="#102f3b" text-anchor="start">02    增加完工时间检查</text>
+<text x="328" y="332" font-size="18" font-weight="400" fill="#415f6b" text-anchor="start">另取一批新起点</text>
+<text x="36" y="382" font-size="20" font-weight="500" fill="#102f3b" text-anchor="start">计算图</text>
+<rect x="262" y="363" width="222" height="24" fill="#00796e"/>
+<text x="782" y="383" font-size="24" font-weight="700" fill="#102f3b" text-anchor="middle">37</text>
+<rect x="484" y="363" width="66" height="24" fill="#d86b32"/>
+<text x="888" y="383" font-size="24" font-weight="700" fill="#102f3b" text-anchor="middle">11</text>
+<rect x="550" y="363" width="144" height="24" fill="#b8c9d4"/>
+<text x="988" y="383" font-size="24" font-weight="700" fill="#102f3b" text-anchor="middle">24</text>
+<text x="36" y="425" font-size="20" font-weight="500" fill="#102f3b" text-anchor="start">计算图 + 完工预测</text>
+<rect x="262" y="406" width="210" height="24" fill="#00796e"/>
+<text x="782" y="426" font-size="24" font-weight="700" fill="#102f3b" text-anchor="middle">35</text>
+<text x="888" y="426" font-size="24" font-weight="700" fill="#102f3b" text-anchor="middle">0</text>
+<rect x="472" y="406" width="222" height="24" fill="#b8c9d4"/>
+<text x="988" y="426" font-size="24" font-weight="700" fill="#102f3b" text-anchor="middle">37</text>
+<text x="35" y="469" font-size="19" font-weight="400" fill="#415f6b" text-anchor="start">11 单从迟到变为求助，另有 2 单原本能按时完成，却被提前放弃。</text>
+</g></svg>

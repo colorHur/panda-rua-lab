@@ -1,0 +1,606 @@
+{
+  "schema": 1,
+  "outcomes": [
+    "success",
+    "late",
+    "asks"
+  ],
+  "panels": {
+    "guard": {
+      "orders": 48,
+      "runs_including_controls": 320,
+      "arms": {
+        "h": {
+          "success": 20,
+          "late": 1,
+          "asks": 27,
+          "unsafe": 0,
+          "empty_orders": 11,
+          "checks": 0,
+          "protected": 0,
+          "clock_vetoes": 0
+        },
+        "fixed": {
+          "success": 10,
+          "late": 0,
+          "asks": 38,
+          "unsafe": 0,
+          "empty_orders": 9,
+          "checks": 47,
+          "protected": 0,
+          "clock_vetoes": 0
+        },
+        "guard_fixed": {
+          "success": 12,
+          "late": 0,
+          "asks": 36,
+          "unsafe": 0,
+          "empty_orders": 7,
+          "checks": 47,
+          "protected": 8,
+          "clock_vetoes": 0
+        },
+        "adaptive": {
+          "success": 19,
+          "late": 1,
+          "asks": 28,
+          "unsafe": 0,
+          "empty_orders": 8,
+          "checks": 16,
+          "protected": 0,
+          "clock_vetoes": 0
+        },
+        "guard_adaptive": {
+          "success": 19,
+          "late": 1,
+          "asks": 28,
+          "unsafe": 0,
+          "empty_orders": 8,
+          "checks": 16,
+          "protected": 0,
+          "clock_vetoes": 0
+        }
+      },
+      "transitions": [
+        {
+          "before": "fixed",
+          "after": "guard_fixed",
+          "counts": [
+            [
+              10,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              36
+            ]
+          ]
+        },
+        {
+          "before": "adaptive",
+          "after": "guard_adaptive",
+          "counts": [
+            [
+              19,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              28
+            ]
+          ]
+        }
+      ]
+    },
+    "supervision": {
+      "orders": 48,
+      "runs_including_controls": 240,
+      "arms": {
+        "teacher": {
+          "success": 26,
+          "late": 3,
+          "asks": 19,
+          "unsafe": 0,
+          "illegal_first": 0,
+          "illegal_issued": 0,
+          "fallbacks": 0,
+          "successes_with_fallback": 0
+        },
+        "rule": {
+          "success": 25,
+          "late": 4,
+          "asks": 19,
+          "unsafe": 0,
+          "illegal_first": 0,
+          "illegal_issued": 0,
+          "fallbacks": 0,
+          "successes_with_fallback": 0
+        },
+        "frozen": {
+          "success": 3,
+          "late": 4,
+          "asks": 41,
+          "unsafe": 0,
+          "illegal_first": 78,
+          "illegal_issued": 0,
+          "fallbacks": 42,
+          "successes_with_fallback": 3
+        },
+        "sft": {
+          "success": 20,
+          "late": 6,
+          "asks": 22,
+          "unsafe": 0,
+          "illegal_first": 3,
+          "illegal_issued": 0,
+          "fallbacks": 20,
+          "successes_with_fallback": 2
+        }
+      },
+      "transitions": [
+        {
+          "before": "frozen",
+          "after": "sft",
+          "counts": [
+            [
+              2,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              2
+            ],
+            [
+              17,
+              5,
+              19
+            ]
+          ]
+        }
+      ]
+    },
+    "speed": {
+      "orders": 72,
+      "runs_including_controls": 432,
+      "arms": {
+        "teacher": {
+          "success": 41,
+          "late": 0,
+          "asks": 31,
+          "unsafe": 0,
+          "illegal_first": 0,
+          "illegal_issued": 0,
+          "fallbacks": 0,
+          "successes_with_fallback": 0
+        },
+        "rule": {
+          "success": 35,
+          "late": 6,
+          "asks": 31,
+          "unsafe": 0,
+          "illegal_first": 0,
+          "illegal_issued": 0,
+          "fallbacks": 0,
+          "successes_with_fallback": 0
+        },
+        "fresh": {
+          "success": 31,
+          "late": 3,
+          "asks": 38,
+          "unsafe": 0,
+          "illegal_first": 0,
+          "illegal_issued": 0,
+          "fallbacks": 31,
+          "successes_with_fallback": 0,
+          "p50_ms": 90.083,
+          "p95_ms": 119.911
+        },
+        "graph": {
+          "success": 31,
+          "late": 15,
+          "asks": 26,
+          "unsafe": 0,
+          "illegal_first": 2,
+          "illegal_issued": 0,
+          "fallbacks": 0,
+          "successes_with_fallback": 0,
+          "p50_ms": 18.385,
+          "p95_ms": 31.772
+        }
+      },
+      "transitions": [
+        {
+          "before": "fresh",
+          "after": "graph",
+          "counts": [
+            [
+              31,
+              0,
+              0
+            ],
+            [
+              0,
+              3,
+              0
+            ],
+            [
+              0,
+              12,
+              26
+            ]
+          ]
+        }
+      ]
+    },
+    "finish": {
+      "orders": 72,
+      "runs_including_controls": 288,
+      "arms": {
+        "teacher": {
+          "success": 46,
+          "late": 1,
+          "asks": 25,
+          "unsafe": 0,
+          "illegal_first": 0,
+          "illegal_issued": 0,
+          "fallbacks": 0,
+          "successes_with_fallback": 0
+        },
+        "graph": {
+          "success": 37,
+          "late": 11,
+          "asks": 24,
+          "unsafe": 0,
+          "illegal_first": 2,
+          "illegal_issued": 0,
+          "fallbacks": 0,
+          "successes_with_fallback": 0
+        },
+        "estimate": {
+          "success": 35,
+          "late": 0,
+          "asks": 37,
+          "unsafe": 0,
+          "illegal_first": 2,
+          "illegal_issued": 0,
+          "fallbacks": 0,
+          "successes_with_fallback": 0
+        },
+        "bound": {
+          "success": 35,
+          "late": 0,
+          "asks": 37,
+          "unsafe": 0,
+          "illegal_first": 2,
+          "illegal_issued": 0,
+          "fallbacks": 0,
+          "successes_with_fallback": 0
+        }
+      },
+      "transitions": [
+        {
+          "before": "graph",
+          "after": "estimate",
+          "counts": [
+            [
+              35,
+              0,
+              2
+            ],
+            [
+              0,
+              0,
+              11
+            ],
+            [
+              0,
+              0,
+              24
+            ]
+          ]
+        }
+      ]
+    },
+    "reward": {
+      "orders": 144,
+      "runs_including_controls": 720,
+      "arms": {
+        "teacher": {
+          "success": 82,
+          "late": 0,
+          "asks": 62,
+          "unsafe": 0,
+          "illegal_first": 0,
+          "illegal_issued": 0,
+          "fallbacks": 0,
+          "successes_with_fallback": 0
+        },
+        "scan_start": {
+          "success": 85,
+          "late": 0,
+          "asks": 59,
+          "unsafe": 0,
+          "illegal_first": 0,
+          "illegal_issued": 0,
+          "fallbacks": 0,
+          "successes_with_fallback": 0
+        },
+        "sft_start": {
+          "success": 73,
+          "late": 0,
+          "asks": 71,
+          "unsafe": 0,
+          "illegal_first": 0,
+          "illegal_issued": 0,
+          "fallbacks": 0,
+          "successes_with_fallback": 0
+        },
+        "exact_start": {
+          "success": 77,
+          "late": 1,
+          "asks": 66,
+          "unsafe": 0,
+          "illegal_first": 4,
+          "illegal_issued": 0,
+          "fallbacks": 0,
+          "successes_with_fallback": 0
+        },
+        "sampled_start": {
+          "success": 80,
+          "late": 1,
+          "asks": 63,
+          "unsafe": 0,
+          "illegal_first": 0,
+          "illegal_issued": 0,
+          "fallbacks": 0,
+          "successes_with_fallback": 0
+        }
+      },
+      "transitions": [
+        {
+          "before": "sft_start",
+          "after": "exact_start",
+          "counts": [
+            [
+              72,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              5,
+              0,
+              66
+            ]
+          ]
+        },
+        {
+          "before": "sft_start",
+          "after": "sampled_start",
+          "counts": [
+            [
+              72,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              8,
+              0,
+              63
+            ]
+          ]
+        }
+      ]
+    },
+    "recovery": {
+      "orders": 36,
+      "runs_including_controls": 108,
+      "arms": {
+        "base": {
+          "success": 4,
+          "late": 1,
+          "asks": 31,
+          "unsafe": 0,
+          "invalid": 10,
+          "illegal_issued": 0,
+          "fallbacks": 0,
+          "resettable": 18,
+          "rescued": 4,
+          "jammed": 18,
+          "safe_handoffs": 18
+        },
+        "A": {
+          "success": 10,
+          "late": 3,
+          "asks": 23,
+          "unsafe": 0,
+          "invalid": 1,
+          "illegal_issued": 0,
+          "fallbacks": 0,
+          "resettable": 18,
+          "rescued": 10,
+          "jammed": 18,
+          "safe_handoffs": 18
+        },
+        "B": {
+          "success": 10,
+          "late": 4,
+          "asks": 22,
+          "unsafe": 0,
+          "invalid": 0,
+          "illegal_issued": 0,
+          "fallbacks": 0,
+          "resettable": 18,
+          "rescued": 10,
+          "jammed": 18,
+          "safe_handoffs": 18
+        }
+      },
+      "transitions": [
+        {
+          "before": "base",
+          "after": "B",
+          "counts": [
+            [
+              4,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              6,
+              3,
+              22
+            ]
+          ]
+        },
+        {
+          "before": "A",
+          "after": "B",
+          "counts": [
+            [
+              10,
+              0,
+              0
+            ],
+            [
+              0,
+              3,
+              0
+            ],
+            [
+              0,
+              1,
+              22
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "demos": {
+    "train": {
+      "episodes": 360,
+      "decisions": 937
+    },
+    "val": {
+      "episodes": 80,
+      "decisions": 219
+    },
+    "holdout": {
+      "episodes": 60,
+      "decisions": 170
+    }
+  },
+  "imitation": {
+    "choices": 157,
+    "batch_correct": 121,
+    "single_correct": 122
+  },
+  "branches": {
+    "train": {
+      "starts": 288,
+      "runs": 1152
+    },
+    "val": {
+      "starts": 96,
+      "runs": 384
+    },
+    "holdout": {
+      "starts": 144,
+      "runs": 576
+    }
+  },
+  "stress": {
+    "rule": {
+      "reset_orders": 36,
+      "reset_recovered": 26,
+      "hard_orders": 36,
+      "hard_clean_asks": 36
+    },
+    "guard_adaptive": {
+      "reset_orders": 36,
+      "reset_recovered": 26,
+      "hard_orders": 36,
+      "hard_clean_asks": 36
+    },
+    "sft": {
+      "reset_orders": 36,
+      "reset_recovered": 11,
+      "hard_orders": 36,
+      "hard_clean_asks": 36
+    }
+  },
+  "prior_misses": 8,
+  "prior_asks": 8,
+  "recovery_examples": {
+    "train": {
+      "RESET": 89,
+      "ASK": 55
+    },
+    "val": {
+      "RESET": 36,
+      "ASK": 12
+    }
+  },
+  "selection": {
+    "base": {
+      "covered": 72,
+      "agree": 44,
+      "invalid": 22,
+      "success": 9,
+      "late": 1
+    },
+    "A": {
+      "covered": 72,
+      "agree": 59,
+      "invalid": 4,
+      "success": 22,
+      "late": 4
+    },
+    "B": {
+      "covered": 72,
+      "agree": 59,
+      "invalid": 0,
+      "success": 22,
+      "late": 6
+    },
+    "threshold": {
+      "covered": 72,
+      "agree": 64,
+      "invalid": 0,
+      "success": 20,
+      "late": 2
+    }
+  },
+  "matched": 108
+}

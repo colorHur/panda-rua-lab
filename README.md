@@ -2,9 +2,11 @@
 
 Panda 搬运方孔件时，零件从夹爪里滑落。机械臂回去抓了一次，又抓空了。**下一步是重新定位、侧推避障，还是停止操作？**
 
-这里用 MuJoCo 和 robosuite 研究机器人操作智能体（Robot Use Agent，RUA）如何根据执行结果改变计划。方孔装配中，扩散策略负责常规操作，Qwen3-0.6B 在异常发生后选择恢复技能。移动托盘分拣中，规划器根据传感器反馈估计故障概率，权衡操作耗时和按时完成的机会。所有结果均来自 Panda 仿真。
+这里用 MuJoCo 和 robosuite 研究机器人操作智能体（Robot Use Agent，RUA）如何根据执行结果改变计划。方孔装配中，扩散策略负责常规操作，Qwen3-0.6B 在异常发生后选择恢复技能。移动托盘分拣中，概率规划器根据传感器反馈估计故障状态，权衡动作耗时和交付机会。新实验用它的轨迹训练分拣技能选择模型，再让模型与规则、规划器在同一起点上分别执行。所有结果均来自 Panda 仿真。
 
-[一次重抓的完整过程](#retry) · [配对实验](#results) · [移动托盘分拣](#sorting) · [本地复算](#reproduce) · [视觉抓取基线](#lift)
+[一次重抓的完整过程](#retry) · [配对实验](#results) · [移动托盘分拣](#sorting) · [回执与后训练](#recovery-j) · [本地复算](#reproduce) · [视觉抓取基线](#lift)
+
+**最新实验 · [模型提前给出指令，订单为什么仍会迟到？](#recovery-j)** 分拣模型的提案中位延迟从 90.08 ms 降到 18.39 ms，72 个故障起点中仍是同样的 31 单按时交付。[查看同一起点的结果变化](recovery-7j/results.svg) · [复算六组对照](recovery-7j/)
 
 <p align="center">
   <a href="panda-assembly/media/assembly.mp4"><img src="panda-assembly/media/assembly.gif" width="660" alt="来料偏移 8 毫米时，左侧示教路径补偿使工件挂在柱顶，右侧双目扩散策略完成装配"></a>
@@ -59,6 +61,32 @@ Panda 搬运方孔件时，零件从夹爪里滑落。机械臂回去抓了一�
 
 [配对结果](recovery-adaptive/results.svg) · [复测决策模型](recovery-adaptive/fit_i.py) · [采样时序分析](recovery-adaptive/timing_i.py) · [消融与限制](recovery-adaptive/)
 
+<a id="recovery-j"></a>
+
+## 新校准能改写旧回执吗？
+
+在一次固定复测失败中，夹爪第 4 拍采样，第 21 拍才收到新校准。这期间传感器偏差反向，用新值回算，闭爪时的零偏误差从 **0.422 mm 放大到 19.463 mm**。7J 用采样时间和松爪反馈检查两次测量能否共用校准。保留旧证据后，规划器先扫描确认位置，再转腕取件，在 212 拍预算内用 204 拍完成。
+
+另取 48 个故障起点配对测试，固定复测加保护后从 10 单交付增至 12 单，新增两单都来自同一料架。自适应复测加保护前后均为 19 单。[保护判据](recovery-7j/guard_j.py) · [失败分析与实验边界](recovery-7j/#receipts)
+
+### 从工具调用轨迹到闭环交付
+
+用 500 单分拣轨迹构建训练、验证和留出集。Qwen3-0.6B 根据已收到的回执给八个技能打分，Python 控制器限制合法动作、检查时限并负责下发。下面各行使用各自的评测起点。
+
+| 问题 | 配对结果 |
+|---|---|
+| 监督微调能学会选工具吗？ | 48 个故障起点中，冻结系统交付 3 单，微调系统 20 单，手工规则 25 单，概率规划器 26 单。冻结系统的 3 单成功都用过规则回退。 |
+| 用整单回报优化首步有用吗？ | 采集 2,112 条四选一首步分支。在另 144 个起点，监督模型交付 73 单，期望回报优化 77 单，REINFORCE 80 单，固定先扫描 85 单。后续均由同一规划器接管。 |
+| 补充空抓示范能多救回订单吗？ | 在 18 个可复位起点，原模型救回 4 单。继续普通训练、混入恢复示范两组都救回相同的 10 单，未观察到补充示范的额外交付收益。 |
+
+### 模型按时回复，机械臂还来得及完成动作吗？
+
+此前有 12 单的模型提案超时，规则接管后选择求助。启用 CUDA Graph 后提案赶上了截止时间，机械臂继续执行，却赶不上交付时限。另取一批起点增加完工时间检查，避免了 11 单迟到，同时误拒了 2 单原本能成功的订单。
+
+![两个独立的 72 单实验。加速前后均按时交付 31 单，另批加入完工预测后从 37 单降到 35 单](recovery-7j/results.svg)
+
+[八技能约束与训练目标](recovery-7j/posttrain.py) · [空抓后的受控对照](recovery-7j/#recovery) · [匿名统计](recovery-7j/evidence.json) · [复算结果](recovery-7j/report.py)
+
 <a id="reproduce"></a>
 
 ## 本地复算
@@ -71,9 +99,12 @@ python3 recovery-clearance/report.py
 python3 recovery-rtc/report.py
 python3 recovery-belief/report.py
 python3 recovery-adaptive/report_i.py --table recovery-adaptive/evidence.json
+python3 recovery-7j/report.py
 ```
 
 在第一条命令的输出中，比较 `rule_plus`、`matched`、`rua` 三行，分别对应增强规则、具备重试能力的固定规则和 Qwen3 调度。
+
+最后一条命令从配对计数复算交付率、获益和丢单。要试用合成回执、检查过期指令或运行训练目标的单元测试，见 [7J 运行说明](recovery-7j/#run)。
 
 <details>
 <summary>更多对照实验与源码</summary>
